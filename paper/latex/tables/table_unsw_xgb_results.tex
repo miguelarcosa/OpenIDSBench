@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{XGBoost performance on UNSW-NB15 across five final seeds.}
+\label{tab:unsw_xgb_results}
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Protocol} & \textbf{MCC} & \textbf{95\% CI} & \textbf{F1} & \textbf{Prec.} & \textbf{Recall} & \textbf{FPR} & \textbf{FNR} \\
+\midrule
+P1 Random & 0.8948 & [0.8933, 0.8963] & 0.9601 & 0.9809 & 0.9401 & 0.0324 & 0.0599 \\
+P2 Official & 0.7525 & [0.7499, 0.7551] & 0.8933 & 0.8189 & 0.9825 & 0.2661 & 0.0175 \\
+P3 Clean official & 0.6818 & [0.6783, 0.6853] & 0.7985 & 0.6820 & 0.9631 & 0.2532 & 0.0369 \\
+\bottomrule
+\end{tabular}
+\end{table}

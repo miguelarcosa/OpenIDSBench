@@ -1,0 +1,29 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 05 Logistic Regression
+==============================================================================
+
+MODEL SELECTION
+Primary selection metric: validation MCC
+C grid: 0.01, 0.1, 1, 10, 100
+class_weight: None, balanced
+solver: newton-cg
+penalty: l2
+Decision threshold: 0.5 (not tuned)
+
+FINAL TEST RESULTS
+P1_random: C=10.0, class_weight=None, MCC=0.781163, F1=0.814705, Precision=0.862755, Recall=0.771725, ROC-AUC=0.965062, AP=0.916734, FPR=0.025020, FNR=0.228275
+P2_cross_day: C=100.0, class_weight=None, MCC=-0.019646, F1=0.005322, Precision=0.113529, Recall=0.002725, ROC-AUC=0.316366, AP=0.158344, FPR=0.006172, FNR=0.997275
+P3_clean_cross_day: C=100.0, class_weight=None, MCC=-0.011799, F1=0.007648, Precision=0.116715, Recall=0.003953, ROC-AUC=0.331977, AP=0.125358, FPR=0.006337, FNR=0.996047
+
+OOD DIAGNOSTIC RESULTS (NOT USED FOR HPO)
+P2_cross_day: MCC=0.013068, F1=0.006864, Recall=0.060345, FPR=0.007314, FNR=0.939655, AP=0.001268
+P3_clean_cross_day: MCC=0.019180, F1=0.010207, Recall=0.081776, FPR=0.007703, FNR=0.918224, AP=0.003751
+
+NOTE:
+- P1 validation-to-test difference is an IID generalization comparison.
+- P2/P3 validation-to-test values are selection-to-test differences under
+  source/day/attack-family shift, not pure IID generalization gaps.
+- pr_auc is computed using sklearn average_precision_score.
+- Fit times are trace-only, not the final operational benchmark.
+
+Total wall time seconds: 14847.746
+STEP05_LR_OK=True

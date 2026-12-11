@@ -1,0 +1,4 @@
+dataset,model,protocol,n_seeds,n_estimators,n_input_features,mean_tree_depth_mean,mean_tree_depth_std,max_tree_depth_observed_mean,max_tree_depth_observed_std,mean_leaves_per_tree_mean,mean_leaves_per_tree_std,total_leaves_mean,total_leaves_std,mean_nodes_per_tree_mean,mean_nodes_per_tree_std,total_nodes_mean,total_nodes_std
+CSE-CIC-IDS2018,RandomForest,P1_random,5,300,70,20.0,0.0,20.0,0.0,8595.473333333332,49.16821409994211,2578642.0,14750.46422998273,17189.946666666663,98.33642819988422,5156984.0,29500.92845996546
+CSE-CIC-IDS2018,RandomForest,P2_cross_day,5,300,68,19.93933333333333,0.011642832797715512,20.0,0.0,226.69333333333333,1.4527464411321782,68008.0,435.8239323396548,452.38666666666666,2.9054928822643564,135716.0,871.6478646793096
+CSE-CIC-IDS2018,RandomForest,P3_clean_cross_day,5,300,68,33.69266666666667,0.23991202091136984,40.0,0.0,298.65,2.4742529736827326,89595.0,742.2758921048157,596.3,4.948505947365465,178890.0,1484.5517842096315

@@ -1,0 +1,23 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "model": "MLP",
+  "protocol": "P3_clean_cross_day",
+  "architecture": "256-128",
+  "hidden_layer_sizes": [
+    256,
+    128
+  ],
+  "alpha": 0.0001,
+  "learning_rate_init": 0.0005,
+  "sample_weight_mode": "none",
+  "solver": "adam",
+  "activation": "relu",
+  "batch_size": 512,
+  "max_iter": 200,
+  "early_stopping": true,
+  "validation_fraction": 0.1,
+  "n_iter_no_change": 10,
+  "tol": 0.0001,
+  "validation_mcc": 0.9994060731688944,
+  "decision_threshold": 0.5
+}

@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Final Decision Tree test performance on CSE-CIC-IDS2018. P1 is an IID random split, whereas P2 and P3 evaluate transfer across source/day/attack-family shift. AP denotes average precision.}
+\label{tab:csecic2018_dt_test}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Protocol & MCC & F1 & Precision & Recall & ROC-AUC & AP & FPR & FNR \\
+\midrule
+P1\_random & 0.9642 & 0.9697 & 0.9965 & 0.9443 & 0.9902 & 0.9803 & 0.0007 & 0.0557 \\
+P2\_cross\_day & -0.0025 & 0.0000 & 0.0000 & 0.0000 & 0.5000 & 0.2249 & 0.0000 & 1.0000 \\
+P3\_clean\_cross\_day & 0.0084 & 0.0015 & 0.3404 & 0.0007 & 0.5002 & 0.1749 & 0.0003 & 0.9993 \\
+\bottomrule
+\end{tabular}
+\end{table}

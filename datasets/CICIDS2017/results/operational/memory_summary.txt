@@ -1,0 +1,26 @@
+OpenIDSBench - CICIDS2017 - Controlled inference memory
+========================================================================
+
+Standard Pareto memory reference: batch_size=1024
+
+P1_random
+  MLP: peak=168.883 MB, delta=1.660 MB, model=0.104 MB
+  LR: peak=172.426 MB, delta=4.703 MB, model=0.001 MB
+  DT: peak=175.781 MB, delta=8.652 MB, model=0.032 MB
+  XGB: peak=306.566 MB, delta=139.285 MB, model=3.109 MB
+  RF: peak=341.496 MB, delta=173.895 MB, model=21.153 MB
+
+P2_cross_day
+  MLP: peak=170.613 MB, delta=3.289 MB, model=0.437 MB
+  LR: peak=172.125 MB, delta=4.703 MB, model=0.001 MB
+  DT: peak=176.246 MB, delta=8.523 MB, model=0.022 MB
+  RF: peak=220.020 MB, delta=52.668 MB, model=6.838 MB
+  XGB: peak=287.828 MB, delta=120.668 MB, model=1.415 MB
+
+P3_clean_cross_day
+  MLP: peak=170.668 MB, delta=3.301 MB, model=0.547 MB
+  LR: peak=172.145 MB, delta=4.746 MB, model=0.001 MB
+  DT: peak=176.000 MB, delta=8.637 MB, model=0.015 MB
+  RF: peak=221.531 MB, delta=54.566 MB, model=6.548 MB
+  XGB: peak=292.023 MB, delta=124.117 MB, model=1.697 MB
+

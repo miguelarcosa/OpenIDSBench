@@ -1,0 +1,25 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    width=0.82\linewidth,
+    height=7cm,
+    ylabel={Transformed features},
+    symbolic x coords={P1 Random,P2 Official,P3 Clean official},
+    xtick=data,
+    bar width=20pt,
+    ymin=0,
+    nodes near coords,
+    grid=major
+]
+\addplot table[
+    col sep=comma,
+    x=protocol,
+    y=transformed_features
+]{../figure_data/fig_unsw_preprocessing_dimension.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{Number of predictive features after protocol-specific one-hot encoding of UNSW-NB15.}
+\label{fig:unsw_preprocessing_dimension}
+\end{figure}

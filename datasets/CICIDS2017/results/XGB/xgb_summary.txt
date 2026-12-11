@@ -1,0 +1,14 @@
+OpenIDSBench - CICIDS2017 - Step 08 XGBoost
+==============================================================================
+n_estimators=400
+subsample=0.8
+colsample_bytree=0.8
+HPO seed=0
+Final seeds=[0, 42, 1337, 2026, 9999]
+P1: HPO on frozen random validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of Monday-Wednesday; refit on all Monday-Wednesday.
+Thursday: OOD diagnostic only for P2/P3. Friday: final test.
+
+P1_random: lr=0.1, depth=8, child=1, spw=unity(1.000000), selection_MCC(seed0)=0.997828, OOD_MCC(mean)=0.998252, test_MCC(mean)=0.997684, CI95=[0.997644, 0.997723], Recall=0.998936, FPR=0.000652, FNR=0.001064
+P2_cross_day: lr=0.1, depth=8, child=5, spw=train_neg_over_pos(5.260733), selection_MCC(seed0)=0.999479, OOD_MCC(mean)=0.894089, test_MCC(mean)=0.427875, CI95=[0.421048, 0.434701], Recall=0.276044, FPR=0.000161, FNR=0.723956
+P3_clean_cross_day: lr=0.1, depth=8, child=1, spw=unity(1.000000), selection_MCC(seed0)=0.999583, OOD_MCC(mean)=0.899023, test_MCC(mean)=0.487117, CI95=[0.431599, 0.542634], Recall=0.331782, FPR=0.000082, FNR=0.668218

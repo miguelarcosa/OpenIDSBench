@@ -1,0 +1,43 @@
+OpenIDSBench - UNSW-NB15 - Audit Summary
+============================================================
+UTC timestamp: 2026-10-26T22:01:00.323975+00:00
+Python: 3.11.17
+Pandas: 3.1.0
+NumPy: 2.4.6
+
+SOURCE FILES
+UNSW_NB15_training-set.csv: bec7dd5ec88dc2a0ccc7a07879d338395ed7421750f675fd0339e07dfe0648fa
+UNSW_NB15_testing-set.csv: 734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559
+
+SCHEMA
+Columns: 45
+Predictive features: 42
+Excluded from predictors: ['attack_cat', 'id', 'label']
+Categorical predictors: ['proto', 'service', 'state']
+
+TRAIN
+Rows: 175341
+Benign: 56000
+Attack: 119341
+Attack ratio: 0.680622
+Missing values: 0
+Infinite values: 0
+
+TEST
+Rows: 82332
+Benign: 37000
+Attack: 45332
+Attack ratio: 0.550600
+Missing values: 0
+Infinite values: 0
+
+QUALITY / CONTAMINATION INDICATORS
+Constant predictive features found: 0
+Conflicting exact predictive vectors: 414
+Unique train-test predictor-vector overlap: 1302
+Unique train-test predictor+label overlap: 1123
+Test rows whose predictors appear in train: 8541
+Test rows whose predictors+label appear in train: 8245
+
+NOTE
+This is an audit only. No rows or features were modified.

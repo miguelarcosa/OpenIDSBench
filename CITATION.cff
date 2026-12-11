@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use OpenIDSBench in your research, please cite the software and the associated article when its final bibliographic record becomes available."
+title: "OpenIDSBench: A Reproducible Multi-Dataset, Leakage-Aware Benchmark for Intrusion Detection under Distribution Shift and Operational Constraints"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Arcos-Argudo"
+    given-names: "Miguel"
+  - family-names: "Guevara"
+    given-names: "María Gabriela"
+  - family-names: "Bojorque"
+    given-names: "Rodolfo"
+keywords:
+  - intrusion detection
+  - cybersecurity
+  - machine learning
+  - reproducible benchmarking
+  - distribution shift
+  - data leakage
+  - Pareto analysis
+  - operational efficiency
+license: MIT
+abstract: >-
+  OpenIDSBench is a reproducible, leakage-aware benchmark for evaluating
+  machine-learning-based network intrusion detection under distribution shift
+  and operational constraints. It compares five supervised-learning models
+  across UNSW-NB15, CICIDS2017, and CSE-CIC-IDS2018 using dataset-specific
+  P1-P3 evaluation stages, cross-dataset statistical analysis, controlled
+  operational measurements, and multi-objective Pareto analysis.

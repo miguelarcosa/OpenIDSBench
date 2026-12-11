@@ -1,0 +1,48 @@
+OpenIDSBench - UNSW-NB15 - Split Protocol Summary
+========================================================================
+UTC timestamp: 2026-10-26T22:23:27.246985+00:00
+Split seed: 0
+scikit-learn: 1.9.1
+
+PROTOCOL INTERPRETATION
+P1_random: conventional random-split condition over raw pooled data.
+P2_official: raw official train/test condition; validation extracted from official train.
+P3_clean_official: cleaned/decontaminated official condition.
+
+CAUTION
+Protocol differences are not interpreted as pure causal effects of a single factor.
+
+P1_RANDOM
+train: rows=180371, benign=65100, attack=115271, attack_ratio=0.639077
+validation: rows=38651, benign=13950, attack=24701, attack_ratio=0.639078
+test: rows=38651, benign=13950, attack=24701, attack_ratio=0.639078
+train-validation unique predictor overlap: 7389
+train-test unique predictor overlap: 7501
+validation-test unique predictor overlap: 4863
+
+P2_OFFICIAL
+train: rows=149039, benign=47600, attack=101439, attack_ratio=0.680621
+validation: rows=26302, benign=8400, attack=17902, attack_ratio=0.680633
+test: rows=82332, benign=37000, attack=45332, attack_ratio=0.550600
+train-validation unique predictor overlap: 5131
+train-test unique predictor overlap: 1220
+validation-test unique predictor overlap: 578
+
+P3_CLEAN_OFFICIAL
+train: rows=85535, benign=43899, attack=41636, attack_ratio=0.486771
+validation: rows=15095, benign=7747, attack=7348, attack_ratio=0.486784
+test: rows=52640, benign=33662, attack=18978, attack_ratio=0.360524
+train-validation unique predictor overlap: 0
+train-test unique predictor overlap: 0
+validation-test unique predictor overlap: 0
+
+PROCESSING EFFICIENCY
+CSV load time (s): 0.132744
+Wall time (s): 5.463329
+Process CPU time (s): 5.750000
+Peak RSS (MB): 904.594
+Average CPU cores used: 1.052
+Throughput (input rows/s): 75218.418
+
+NOTE
+No preprocessing or model training was performed.

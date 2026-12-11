@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{Validation-to-test MCC generalization gap for all UNSW-NB15 models. Positive values indicate lower MCC on test.}
+\label{tab:unsw_all_models_gap}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Model} & \textbf{P1 Random} & \textbf{P2 Official} & \textbf{P3 Clean official} \\
+\midrule
+LR & -0.0046 & 0.2121 & 0.2553 \\
+DT & -0.0024 & 0.1501 & 0.1594 \\
+RF & -0.0086 & 0.1609 & 0.1926 \\
+XGBoost & -0.0039 & 0.1607 & 0.1964 \\
+MLP & 0.0006 & 0.1595 & 0.1955 \\
+\bottomrule
+\end{tabular}
+\end{table}

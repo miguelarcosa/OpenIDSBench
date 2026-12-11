@@ -1,0 +1,14 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "LogisticRegression",
+  "protocol": "P1_random",
+  "C": 100.0,
+  "class_weight": null,
+  "penalty": "l2",
+  "solver": "lbfgs",
+  "max_iter": 1000,
+  "tol": 0.0001,
+  "threshold": 0.5,
+  "selection_metric": "validation_mcc",
+  "selection_seed": 0
+}

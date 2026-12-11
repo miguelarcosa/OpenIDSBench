@@ -1,0 +1,48 @@
+{
+  "utc_timestamp": "2026-10-26T22:48:42.497865+00:00",
+  "python_version": "3.11.17",
+  "platform": "Linux-6.17.0-14-generic-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.0",
+  "scipy_version": "1.17.1",
+  "scikit_learn_version": "1.9.1",
+  "joblib_version": "1.6.0",
+  "solver": "newton-cg",
+  "penalty": "l2",
+  "max_iter": 1000,
+  "tol": 0.0001,
+  "decision_threshold": 0.5,
+  "controlled_threads": 1,
+  "inference_warmup_repetitions": 5,
+  "inference_measured_repetitions": 30,
+  "threadpool_info": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 24,
+      "prefix": "libgomp",
+      "filepath": "/home/miguel/miniconda3/envs/openidsbench/lib/python3.11/site-packages/scikit_learn.libs/libgomp-e985bcbb.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 24,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/miguel/miniconda3/envs/openidsbench/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 24,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/miguel/miniconda3/envs/openidsbench/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-6cdc3b4a.so",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ]
+}

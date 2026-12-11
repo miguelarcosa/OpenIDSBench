@@ -1,0 +1,4 @@
+protocol,description,source,split_seed,train_definition,validation_definition,test_definition
+P1_random,Raw pooled corpus; stratified random 70/15/15 split.,raw,0,70% stratified pooled corpus,15% stratified pooled corpus,15% stratified pooled corpus
+P2_cross_day,"Raw cross-day split: Monday-Wednesday train, Thursday validation, Friday test.",raw,,Monday + Tuesday + Wednesday,Thursday,Friday
+P3_clean_cross_day,Clean cross-day split with within-split deduplication and verified zero exact predictor overlap across train/validation/test.,cleaned,,Monday + Tuesday + Wednesday,Thursday,Friday

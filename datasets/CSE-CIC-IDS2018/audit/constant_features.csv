@@ -1,0 +1,9 @@
+feature,all_missing,globally_constant,finite_value
+Bwd PSH Flags,False,True,0.0
+Bwd URG Flags,False,True,0.0
+Fwd Byts/b Avg,False,True,0.0
+Fwd Pkts/b Avg,False,True,0.0
+Fwd Blk Rate Avg,False,True,0.0
+Bwd Byts/b Avg,False,True,0.0
+Bwd Pkts/b Avg,False,True,0.0
+Bwd Blk Rate Avg,False,True,0.0

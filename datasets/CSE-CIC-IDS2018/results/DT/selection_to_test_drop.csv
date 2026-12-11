@@ -1,0 +1,4 @@
+protocol,validation_mcc,test_mcc,validation_minus_test_mcc,interpretation
+P1_random,0.963971828163955,0.9642211900216305,-0.0002493618576755452,IID validation-to-test gap
+P2_cross_day,0.9999856928523956,-0.002502082120255246,1.0024877749726508,selection-to-test difference under source/day/family shift
+P3_clean_cross_day,0.999978656658975,0.00844876874556639,0.9915298879134086,selection-to-test difference under source/day/family shift

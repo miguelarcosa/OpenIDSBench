@@ -1,0 +1,21 @@
+section,claim_id,purpose,evidence_file,artifact_class,exists
+Abstract,A01,"Benchmark scope: 3 datasets, 5 models, 3 protocol stages, 45 observations.",results/cross_dataset/cross_dataset_summary.txt,result_text,True
+Abstract,A02,Best descriptive average MCC rank.,results/cross_dataset/average_model_ranks.csv,result_csv,True
+Abstract,A03,Friedman non-significance.,results/cross_dataset/friedman_test.csv,result_csv,True
+Abstract,A04,DT Pareto frequency.,results/cross_dataset/pareto_frequency.csv,result_csv,True
+Methods,M01,Final frozen benchmark provenance.,results/final_freeze/openidsbench_freeze_manifest.json,freeze_manifest,True
+Methods,M02,Dataset-level predictive consistency closure.,results/final_freeze/dataset_closure_status.csv,freeze_result,True
+Methods,M03,Cross-dataset normalized analysis table.,results/cross_dataset/normalized_cross_dataset.csv,result_csv,True
+Methods,M04,Harmonized throughput and Pareto analysis.,results/cross_dataset/pareto_by_block.csv,result_csv,True
+Results,R01,Average model ranks.,results/cross_dataset/average_model_ranks.csv,result_csv,True
+Results,R02,Friedman omnibus test.,results/cross_dataset/friedman_test.csv,result_csv,True
+Results,R03,Nemenyi post-hoc comparisons.,results/cross_dataset/nemenyi_posthoc.csv,result_csv,True
+Results,R04,Cross-dataset Kendall rank stability.,results/cross_dataset/kendall_cross_dataset.csv,result_csv,True
+Results,R05,Protocol-shift MCC sensitivity.,results/cross_dataset/protocol_shift_mcc_drop.csv,result_csv,True
+Results,R06,Pareto frequency.,results/cross_dataset/pareto_frequency.csv,result_csv,True
+Discussion,D01,IID rank stability versus shift instability.,results/cross_dataset/kendall_cross_dataset.csv,result_csv,True
+Discussion,D02,Predictive/operational trade-off and DT consistency.,results/cross_dataset/pareto_frequency.csv,result_csv,True
+Discussion,D03,Dataset-specific severity of protocol shift.,results/cross_dataset/protocol_shift_mcc_drop.csv,result_csv,True
+Reproducibility,P01,Complete frozen-file inventory.,results/final_freeze/freeze_file_inventory.csv,freeze_inventory,True
+Reproducibility,P02,Canonical SHA256 list.,results/final_freeze/SHA256SUMS.txt,hash_list,True
+Reproducibility,P03,Environment snapshot.,results/final_freeze/environment_snapshot.json,environment,True

@@ -1,0 +1,18 @@
+OpenIDSBench - CICIDS2017 - Predictive consolidation
+========================================================================
+
+TEST MCC RANKINGS
+P1_random: 1. XGB (0.997684), 2. RF (0.997572), 3. DT (0.997337), 4. MLP (0.984494), 5. LR (0.818645)
+P2_cross_day: 1. LR (0.515768), 2. RF (0.434527), 3. DT (0.430014), 4. XGB (0.427875), 5. MLP (0.344729)
+P3_clean_cross_day: 1. LR (0.541620), 2. DT (0.518394), 3. XGB (0.487117), 4. MLP (0.430515), 5. RF (0.264833)
+
+KENDALL TAU-B
+P1_random vs P2_cross_day: tau_b=-0.200, p=0.817
+P1_random vs P3_clean_cross_day: tau_b=-0.400, p=0.483
+P2_cross_day vs P3_clean_cross_day: tau_b=0.400, p=0.483
+
+INTERPRETATION NOTE
+The selection-to-test difference is descriptive and is not treated as a pure
+generalization gap because the final model is refit after model selection.
+For P2/P3, Thursday remains a genuine OOD diagnostic evaluation of the final
+Monday-Wednesday-trained model; Friday is the final held-out test.

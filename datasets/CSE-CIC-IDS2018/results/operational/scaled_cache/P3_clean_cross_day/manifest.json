@@ -1,0 +1,9 @@
+{
+  "protocol": "P3_clean_cross_day",
+  "train_size": 2388187056,
+  "train_mtime_ns": 1795034799117949266,
+  "test_size": 408997008,
+  "test_mtime_ns": 1795034807845948733,
+  "fit_split": "train",
+  "dtype": "float32"
+}

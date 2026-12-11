@@ -1,0 +1,12 @@
+artifact_type,relative_path
+table,paper/latex/tables/table_csecic2018_predictive_consolidated.tex
+table,paper/latex/tables/table_csecic2018_predictive_rankings.tex
+table,paper/latex/tables/table_csecic2018_kendall_rank_stability.tex
+figure_data,paper/figure_data/fig_csecic2018_predictive_mcc_by_protocol.csv
+figure_pdf,paper/figures/pdf/fig_csecic2018_predictive_mcc_by_protocol.pdf
+figure_png,paper/figures/png/fig_csecic2018_predictive_mcc_by_protocol.png
+figure_tex,paper/latex/figures/fig_csecic2018_predictive_mcc_by_protocol.tex
+figure_data,paper/figure_data/fig_csecic2018_predictive_rank_shift.csv
+figure_pdf,paper/figures/pdf/fig_csecic2018_predictive_rank_shift.pdf
+figure_png,paper/figures/png/fig_csecic2018_predictive_rank_shift.png
+figure_tex,paper/latex/figures/fig_csecic2018_predictive_rank_shift.tex

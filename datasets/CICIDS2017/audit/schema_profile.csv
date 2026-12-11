@@ -1,0 +1,80 @@
+position,column,role
+0,Destination Port,predictor_candidate
+1,Flow Duration,predictor_candidate
+2,Total Fwd Packets,predictor_candidate
+3,Total Backward Packets,predictor_candidate
+4,Total Length of Fwd Packets,predictor_candidate
+5,Total Length of Bwd Packets,predictor_candidate
+6,Fwd Packet Length Max,predictor_candidate
+7,Fwd Packet Length Min,predictor_candidate
+8,Fwd Packet Length Mean,predictor_candidate
+9,Fwd Packet Length Std,predictor_candidate
+10,Bwd Packet Length Max,predictor_candidate
+11,Bwd Packet Length Min,predictor_candidate
+12,Bwd Packet Length Mean,predictor_candidate
+13,Bwd Packet Length Std,predictor_candidate
+14,Flow Bytes/s,predictor_candidate
+15,Flow Packets/s,predictor_candidate
+16,Flow IAT Mean,predictor_candidate
+17,Flow IAT Std,predictor_candidate
+18,Flow IAT Max,predictor_candidate
+19,Flow IAT Min,predictor_candidate
+20,Fwd IAT Total,predictor_candidate
+21,Fwd IAT Mean,predictor_candidate
+22,Fwd IAT Std,predictor_candidate
+23,Fwd IAT Max,predictor_candidate
+24,Fwd IAT Min,predictor_candidate
+25,Bwd IAT Total,predictor_candidate
+26,Bwd IAT Mean,predictor_candidate
+27,Bwd IAT Std,predictor_candidate
+28,Bwd IAT Max,predictor_candidate
+29,Bwd IAT Min,predictor_candidate
+30,Fwd PSH Flags,predictor_candidate
+31,Bwd PSH Flags,predictor_candidate
+32,Fwd URG Flags,predictor_candidate
+33,Bwd URG Flags,predictor_candidate
+34,Fwd Header Length,predictor_candidate
+35,Bwd Header Length,predictor_candidate
+36,Fwd Packets/s,predictor_candidate
+37,Bwd Packets/s,predictor_candidate
+38,Min Packet Length,predictor_candidate
+39,Max Packet Length,predictor_candidate
+40,Packet Length Mean,predictor_candidate
+41,Packet Length Std,predictor_candidate
+42,Packet Length Variance,predictor_candidate
+43,FIN Flag Count,predictor_candidate
+44,SYN Flag Count,predictor_candidate
+45,RST Flag Count,predictor_candidate
+46,PSH Flag Count,predictor_candidate
+47,ACK Flag Count,predictor_candidate
+48,URG Flag Count,predictor_candidate
+49,CWE Flag Count,predictor_candidate
+50,ECE Flag Count,predictor_candidate
+51,Down/Up Ratio,predictor_candidate
+52,Average Packet Size,predictor_candidate
+53,Avg Fwd Segment Size,predictor_candidate
+54,Avg Bwd Segment Size,predictor_candidate
+55,Fwd Header Length.1,predictor_candidate
+56,Fwd Avg Bytes/Bulk,predictor_candidate
+57,Fwd Avg Packets/Bulk,predictor_candidate
+58,Fwd Avg Bulk Rate,predictor_candidate
+59,Bwd Avg Bytes/Bulk,predictor_candidate
+60,Bwd Avg Packets/Bulk,predictor_candidate
+61,Bwd Avg Bulk Rate,predictor_candidate
+62,Subflow Fwd Packets,predictor_candidate
+63,Subflow Fwd Bytes,predictor_candidate
+64,Subflow Bwd Packets,predictor_candidate
+65,Subflow Bwd Bytes,predictor_candidate
+66,Init_Win_bytes_forward,predictor_candidate
+67,Init_Win_bytes_backward,predictor_candidate
+68,act_data_pkt_fwd,predictor_candidate
+69,min_seg_size_forward,predictor_candidate
+70,Active Mean,predictor_candidate
+71,Active Std,predictor_candidate
+72,Active Max,predictor_candidate
+73,Active Min,predictor_candidate
+74,Idle Mean,predictor_candidate
+75,Idle Std,predictor_candidate
+76,Idle Max,predictor_candidate
+77,Idle Min,predictor_candidate
+78,Label,label

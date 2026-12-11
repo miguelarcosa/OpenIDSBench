@@ -1,0 +1,9 @@
+feature,observed_distinct_nonmissing_values_at_most,observed_value
+Bwd PSH Flags,1,0
+Bwd URG Flags,1,0
+Fwd Avg Bytes/Bulk,1,0
+Fwd Avg Packets/Bulk,1,0
+Fwd Avg Bulk Rate,1,0
+Bwd Avg Bytes/Bulk,1,0
+Bwd Avg Packets/Bulk,1,0
+Bwd Avg Bulk Rate,1,0

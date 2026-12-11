@@ -1,0 +1,31 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 08 XGBoost
+==============================================================================
+xgboost_version=3.2.0
+n_estimators=400
+subsample=0.8
+colsample_bytree=0.8
+tree_method=hist
+HPO seed=0
+Final seeds=[0, 42, 1337, 2026, 9999]
+HPO checkpoints: enabled after every configuration
+Final-seed checkpoints: enabled after every seed
+P1: HPO on frozen random validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of training block; refit on all training block.
+OOD: diagnostic only for P2/P3; never used for HPO.
+
+P1_random: lr=0.1, depth=8, child=5.0, spw=unity(1.000000), selection_MCC(seed0)=0.964404, test_MCC(mean)=0.964676, CI95=[0.964656, 0.964696], Recall=0.943395, FPR=0.000345, FNR=0.056605
+P2_cross_day: lr=0.1, depth=8, child=1.0, spw=unity(1.000000), selection_MCC(seed0)=0.999996, test_MCC(mean)=-0.000081, CI95=[-0.000248, 0.000086], Recall=0.000045, FPR=0.000046, FNR=0.999955
+P3_clean_cross_day: lr=0.1, depth=4, child=1.0, spw=unity(1.000000), selection_MCC(seed0)=0.999975, test_MCC(mean)=0.007777, CI95=[0.002534, 0.013021], Recall=0.000435, FPR=0.000133, FNR=0.999565
+
+OOD DIAGNOSTIC (mean over final seeds)
+P2_cross_day: MCC=0.051042, Recall=0.006250, FPR=0.000004, FNR=0.993750
+P3_clean_cross_day: MCC=0.204965, Recall=0.049065, FPR=0.000004, FNR=0.950935
+
+NOTE:
+- pr_auc is computed with sklearn.average_precision_score.
+- Predictive training uses n_jobs=-1.
+- Final controlled operational benchmarking is separate.
+- P2/P3 selection-to-test differences reflect source/day/attack-family shift, not pure IID generalization gaps.
+
+Current invocation wall time seconds: 4210.009
+STEP08_XGB_OK=True

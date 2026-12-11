@@ -1,0 +1,16 @@
+OpenIDSBench - Step 13 Final Benchmark Freeze
+========================================================================
+
+Freeze version: OpenIDSBench-v1.0-experimental-freeze
+Datasets closed: 3/3
+Predictive consistency: all true
+Step 12 closure: verified
+Paper manifests discovered: 7
+Paper artifacts verified: 107
+Frozen files hashed: 1204
+Frozen bytes hashed: 27788074276
+Git HEAD: ERROR(128): fatal: no es un repositorio git (ni ninguno de los directorios superiores): .git
+Git dirty: False
+
+STEP13_FINAL_FREEZE_OK=True
+OPENIDSBENCH_EXPERIMENTAL_PHASE_CLOSED=True

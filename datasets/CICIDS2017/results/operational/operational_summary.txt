@@ -1,0 +1,32 @@
+OpenIDSBench - CICIDS2017 - Definitive operational benchmark
+============================================================================
+
+All predictive consistency checks:
+True
+
+Consistency status counts:
+consistency_status
+exact_match            13
+boundary_equivalent     2
+
+P1_random
+  XGB: MCC=0.997684, train=103.218017s, latency=241.425us, throughput=278269.0 rows/s, infer_peak_RSS=431.676 MB
+  RF: MCC=0.997572, train=8640.624520s, latency=6415.894us, throughput=86779.9 rows/s, infer_peak_RSS=473.355 MB
+  DT: MCC=0.997337, train=42.195409s, latency=49.424us, throughput=22930280.6 rows/s, infer_peak_RSS=308.094 MB
+  MLP: MCC=0.984494, train=108.385631s, latency=67.036us, throughput=3729937.4 rows/s, infer_peak_RSS=508.316 MB
+  LR: MCC=0.818645, train=40.877358s, latency=63.704us, throughput=33103320.9 rows/s, infer_peak_RSS=307.707 MB
+
+P2_cross_day
+  LR: MCC=0.515768, train=19.178054s, latency=64.416us, throughput=40682706.0 rows/s, infer_peak_RSS=396.754 MB
+  RF: MCC=0.434527, train=3853.105490s, latency=6378.231us, throughput=136955.4 rows/s, infer_peak_RSS=432.500 MB
+  DT: MCC=0.430014, train=29.817071s, latency=50.634us, throughput=27029760.2 rows/s, infer_peak_RSS=386.465 MB
+  XGB: MCC=0.427875, train=59.786805s, latency=166.379us, throughput=374272.7 rows/s, infer_peak_RSS=499.531 MB
+  MLP: MCC=0.344729, train=3919.228044s, latency=165.612us, throughput=13650.4 rows/s, infer_peak_RSS=1404.426 MB
+
+P3_clean_cross_day
+  LR: MCC=0.541620, train=28.000054s, latency=64.311us, throughput=39260699.0 rows/s, infer_peak_RSS=363.492 MB
+  DT: MCC=0.518394, train=20.832802s, latency=50.957us, throughput=26571167.6 rows/s, infer_peak_RSS=354.586 MB
+  XGB: MCC=0.487117, train=57.038179s, latency=185.388us, throughput=338249.2 rows/s, infer_peak_RSS=467.934 MB
+  MLP: MCC=0.430515, train=862.242767s, latency=101.254us, throughput=55193.4 rows/s, infer_peak_RSS=1217.445 MB
+  RF: MCC=0.264833, train=3053.211096s, latency=6461.593us, throughput=138831.0 rows/s, infer_peak_RSS=403.000 MB
+

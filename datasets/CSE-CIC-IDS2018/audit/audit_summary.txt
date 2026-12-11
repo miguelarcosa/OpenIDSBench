@@ -1,0 +1,53 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 01 Audit
+==============================================================================
+
+Official CSV files: 10
+Total bytes: 6,886,649,507
+Raw rows: 16,233,002
+Valid rows after embedded-header exclusion: 16,232,943
+Repeated embedded header rows excluded: 59
+Union columns: 84
+Common columns: 80
+Common model features: 78
+Fingerprint numeric dtype: canonical float64
+Timestamp excluded from predictive feature set: True
+
+SOURCE SCHEMA
+2018-02-14: columns=80, source_specific=--
+2018-02-15: columns=80, source_specific=--
+2018-02-16: columns=80, source_specific=--
+2018-02-20: columns=84, source_specific=Flow ID; Src IP; Src Port; Dst IP
+2018-02-21: columns=80, source_specific=--
+2018-02-22: columns=80, source_specific=--
+2018-02-23: columns=80, source_specific=--
+2018-02-28: columns=80, source_specific=--
+2018-03-01: columns=80, source_specific=--
+2018-03-02: columns=80, source_specific=--
+
+BINARY LABEL DISTRIBUTION
+2018-02-14: raw_rows=1,048,575, valid_rows=1,048,575, repeated_headers=0, benign=667,626, attack=380,949, attack_fraction=0.363302
+2018-02-15: raw_rows=1,048,575, valid_rows=1,048,575, repeated_headers=0, benign=996,077, attack=52,498, attack_fraction=0.050066
+2018-02-16: raw_rows=1,048,575, valid_rows=1,048,574, repeated_headers=1, benign=446,772, attack=601,802, attack_fraction=0.573924
+2018-02-20: raw_rows=7,948,748, valid_rows=7,948,748, repeated_headers=0, benign=7,372,557, attack=576,191, attack_fraction=0.072488
+2018-02-21: raw_rows=1,048,575, valid_rows=1,048,575, repeated_headers=0, benign=360,833, attack=687,742, attack_fraction=0.655883
+2018-02-22: raw_rows=1,048,575, valid_rows=1,048,575, repeated_headers=0, benign=1,048,213, attack=362, attack_fraction=0.000345
+2018-02-23: raw_rows=1,048,575, valid_rows=1,048,575, repeated_headers=0, benign=1,048,009, attack=566, attack_fraction=0.000540
+2018-02-28: raw_rows=613,104, valid_rows=613,071, repeated_headers=33, benign=544,200, attack=68,871, attack_fraction=0.112338
+2018-03-01: raw_rows=331,125, valid_rows=331,100, repeated_headers=25, benign=238,037, attack=93,063, attack_fraction=0.281072
+2018-03-02: raw_rows=1,048,575, valid_rows=1,048,575, repeated_headers=0, benign=762,384, attack=286,191, attack_fraction=0.272933
+
+Features with missing/Inf: 2
+Globally constant/all-missing features: 8
+
+DUPLICATE / CONFLICT AUDIT
+Unique predictor fingerprints: 11,967,473
+Predictor-only duplicate rows removable after first occurrence: 4,265,470
+Predictor+binary-label duplicate rows removable after first occurrence per label: 4,243,131
+Conflicting predictor fingerprints: 22,339
+Rows belonging to conflicting fingerprints: 170,766
+Predictor fingerprints present in >1 source: 186,808
+
+Fingerprint note: duplicate/conflict analysis uses a deterministic dual-64-bit composite row fingerprint over the canonical float64 common model-feature vector to support external-memory auditing.
+
+RAW PROTECTION
+After this successful audit, official CSVs were set to read-only (0444).

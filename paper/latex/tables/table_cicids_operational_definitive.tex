@@ -1,0 +1,28 @@
+\begin{table*}[htbp]
+\centering
+\caption{Definitive CICIDS2017 operational benchmark. Training and inference were measured in isolated single-threaded processes. Latency is median single-record latency; throughput is full-test vectorized batch throughput.}
+\label{tab:cicids-operational-definitive}
+\begin{tabular}{llrrrrr}
+\toprule
+Protocol & Model & MCC & Train (s) & Latency ($\mu$s) & Throughput (rows/s) & Inference RSS (MB) \\
+\midrule
+P1\_random & XGB & 0.9977 & 103.218 & 241.42 & 278269.0 & 431.7 \\
+P1\_random & RF & 0.9976 & 8640.625 & 6415.89 & 86779.9 & 473.4 \\
+P1\_random & DT & 0.9973 & 42.195 & 49.42 & 22930280.6 & 308.1 \\
+P1\_random & MLP & 0.9845 & 108.386 & 67.04 & 3729937.4 & 508.3 \\
+P1\_random & LR & 0.8186 & 40.877 & 63.70 & 33103320.9 & 307.7 \\
+\midrule
+P2\_cross\_day & LR & 0.5158 & 19.178 & 64.42 & 40682706.0 & 396.8 \\
+P2\_cross\_day & RF & 0.4345 & 3853.105 & 6378.23 & 136955.4 & 432.5 \\
+P2\_cross\_day & DT & 0.4300 & 29.817 & 50.63 & 27029760.2 & 386.5 \\
+P2\_cross\_day & XGB & 0.4279 & 59.787 & 166.38 & 374272.7 & 499.5 \\
+P2\_cross\_day & MLP & 0.3447 & 3919.228 & 165.61 & 13650.4 & 1404.4 \\
+\midrule
+P3\_clean\_cross\_day & LR & 0.5416 & 28.000 & 64.31 & 39260699.0 & 363.5 \\
+P3\_clean\_cross\_day & DT & 0.5184 & 20.833 & 50.96 & 26571167.6 & 354.6 \\
+P3\_clean\_cross\_day & XGB & 0.4871 & 57.038 & 185.39 & 338249.2 & 467.9 \\
+P3\_clean\_cross\_day & MLP & 0.4305 & 862.243 & 101.25 & 55193.4 & 1217.4 \\
+P3\_clean\_cross\_day & RF & 0.2648 & 3053.211 & 6461.59 & 138831.0 & 403.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

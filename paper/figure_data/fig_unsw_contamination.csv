@@ -1,0 +1,6 @@
+indicator,value,percentage
+Conflicting exact predictor vectors,414,
+Unique predictor vectors shared train-test,1302,
+Unique predictor+label vectors shared train-test,1123,
+Test rows with predictors present in train,8541,10.373852
+Test rows with predictors+label present in train,8245,10.014332

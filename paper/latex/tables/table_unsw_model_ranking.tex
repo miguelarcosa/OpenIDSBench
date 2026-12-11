@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Model ranking by test MCC under each UNSW-NB15 evaluation protocol.}
+\label{tab:unsw_model_ranking}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Protocol} & \textbf{1st} & \textbf{2nd} & \textbf{3rd} & \textbf{4th} & \textbf{5th} \\
+\midrule
+P1 Random & RF & XGBoost & DT & MLP & LR \\
+P2 Official & XGBoost & RF & DT & MLP & LR \\
+P3 Clean official & DT & RF & XGBoost & MLP & LR \\
+\bottomrule
+\end{tabular}
+\end{table}

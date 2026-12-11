@@ -1,0 +1,15 @@
+{
+  "benchmark_revision": "11v2.2-frozen-predictive-artifacts",
+  "protocol": "P2_cross_day",
+  "source_preprocessor": "/media/miguel/863fcf00-ca42-47c2-885f-0ff88533bafa/OpenIDSBench-data/datasets/CSE-CIC-IDS2018/preprocessed/P2_cross_day/final/preprocessor.npz",
+  "preprocessor_size": 4892,
+  "preprocessor_mtime_ns": 1795034718971514817,
+  "mean_key": "scaler_mean",
+  "scale_key": "scaler_scale",
+  "train_size": 3302908912,
+  "train_mtime_ns": 1795034707575954853,
+  "test_size": 542027040,
+  "test_mtime_ns": 1795034718676954175,
+  "dtype": "float32",
+  "formula": "(X - step04_mean) / step04_scale"
+}

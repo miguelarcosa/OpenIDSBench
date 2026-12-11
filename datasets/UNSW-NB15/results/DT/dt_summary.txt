@@ -1,0 +1,63 @@
+OpenIDSBench - UNSW-NB15 - Decision Tree Summary
+========================================================================
+UTC timestamp: 2026-10-27T16:36:13.813179+00:00
+Random state: 0
+Decision threshold: 0.5
+
+SELECTION RULE
+Maximum validation MCC; ties resolved by lower FNR, lower node count, then lower depth.
+
+FINAL TEST RESULTS
+P1_random:
+  criterion=gini
+  max_depth=20
+  min_samples_leaf=5
+  class_weight=None
+  validation MCC=0.869275
+  test MCC=0.871651
+  test F1=0.952877
+  test precision=0.961198
+  test recall=0.944699
+  test FPR=0.067527
+  test FNR=0.055301
+  tree depth=20
+  leaves=2714
+  nodes=5427
+
+P2_official:
+  criterion=gini
+  max_depth=20
+  min_samples_leaf=1
+  class_weight=None
+  validation MCC=0.889891
+  test MCC=0.739820
+  test F1=0.888678
+  test precision=0.827347
+  test recall=0.959830
+  test FPR=0.245405
+  test FNR=0.040170
+  tree depth=20
+  leaves=3025
+  nodes=6049
+
+P3_clean_official:
+  criterion=entropy
+  max_depth=20
+  min_samples_leaf=10
+  class_weight=None
+  validation MCC=0.844355
+  test MCC=0.684978
+  test F1=0.802437
+  test precision=0.699714
+  test recall=0.940510
+  test FPR=0.227556
+  test FNR=0.059490
+  tree depth=20
+  leaves=1201
+  nodes=2401
+
+TOTAL EXPERIMENT WALL TIME
+431.909336 s
+
+NOTE
+Operational benchmarking is intentionally deferred to the isolated-process benchmark stage.

@@ -1,0 +1,16 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "XGB",
+  "protocol": "P2_cross_day",
+  "batch_size": 32,
+  "threads": 1,
+  "baseline_rss_mb": 167.328125,
+  "peak_rss_mb": 287.78515625,
+  "delta_peak_rss_mb": 120.45703125,
+  "end_rss_mb": 287.78515625,
+  "model_size_mb": 1.4149494171142578,
+  "latency_median_s": 0.00029510539025068283,
+  "latency_p95_s": 0.000345861492678523,
+  "throughput_rows_s": 108435.83701679253,
+  "repeats": 50
+}

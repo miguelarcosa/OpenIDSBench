@@ -1,0 +1,23 @@
+source_file,label,count,fraction
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,DDoS,128027,0.5671310549513832
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,BENIGN,97718,0.4328689450486168
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,PortScan,158930,0.5547933967961406
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,BENIGN,127537,0.4452066032038594
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv,BENIGN,189067,0.9897085843807091
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv,Bot,1966,0.010291415619290908
+MachineLearningCSV/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv,BENIGN,529918,1.0
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,BENIGN,288566,0.9998752607397038
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Infiltration,36,0.00012473926029618645
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,BENIGN,168186,0.9872040195813718
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack � Brute Force,1507,0.008845661693060822
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack � XSS,652,0.003827054694011716
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Web Attack � Sql Injection,21,0.0001232640315555921
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,BENIGN,432074,0.9689734901067258
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,FTP-Patator,7938,0.01780183849171019
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,SSH-Patator,5897,0.013224671401563996
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,BENIGN,440031,0.6352376126565065
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,DoS Hulk,231073,0.33358163599695684
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,DoS GoldenEye,10293,0.014859182073702583
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,DoS slowloris,5796,0.008367222316057531
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,DoS Slowhttptest,5499,0.007938467135265763
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,Heartbleed,11,1.5879821510806218e-05

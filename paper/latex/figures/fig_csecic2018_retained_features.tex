@@ -1,0 +1,10 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,width=0.95\linewidth,height=7cm,ylabel={Retained features},symbolic x coords={P1-selection,P1-final,P2-selection,P2-final,P3-selection,P3-final},xtick=data,x tick label style={rotate=45,anchor=east},ymin=0,ymax=78,grid=major]
+\addplot table[x=plot_label,y=output_features,col sep=comma]{paper/figure_data/fig_csecic2018_retained_features.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{Features retained after train-only preprocessing.}
+\label{fig:csecic2018-retained-features}
+\end{figure}

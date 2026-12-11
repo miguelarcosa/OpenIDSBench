@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Random Forest hyperparameters selected using validation MCC.}
+\label{tab:unsw_rf_hyperparameters}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Protocol} & \textbf{Max depth} & \textbf{Max features} & \textbf{Min. leaf} & \textbf{Class weight} \\
+\midrule
+P1 Random & 40 & 0.5 & 1 & None \\
+P2 Official & 40 & 0.5 & 1 & None \\
+P3 Clean official & None & 0.5 & 1 & balanced\_subsample \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,54 @@
+OpenIDSBench - Step 12 Cross-dataset consolidation
+==============================================================================
+
+Scope:
+- 3 datasets
+- 5 models
+- 3 protocol stages per dataset
+- 45 model-dataset-protocol observations
+- 9 complete ranking blocks
+
+Methodological safeguards:
+- UNSW-NB15 uses definitive frozen-inference outputs.
+- Predictive consistency was required to be fully true for each dataset.
+- P2/P3 protocol semantics remain dataset-specific.
+- Cross-dataset throughput is harmonized to batch=1024.
+- Harmonized Pareto excludes RAM because historical RAM measurement scopes are not strictly identical.
+- Local four-objective Pareto includes the reported RAM only within each dataset/protocol block.
+
+Average MCC ranks (lower is better):
+  XGB: avg_rank=2.2222, wins=3, top2=5, mean_MCC=0.579350
+  RF: avg_rank=2.5556, wins=1, top2=6, mean_MCC=0.555814
+  DT: avg_rank=2.6667, wins=1, top2=3, mean_MCC=0.579151
+  MLP: avg_rank=3.4444, wins=2, top2=2, mean_MCC=0.554738
+  LR: avg_rank=4.1111, wins=2, top2=2, mean_MCC=0.514398
+
+Friedman: chi2=8.444444, p=0.0765892, significant=False
+
+Nemenyi significant pairs (alpha=0.05):
+  none
+
+Pareto frequency (out of 9 blocks):
+  DT: harmonized=9, local4=9
+  LR: harmonized=7, local4=9
+  XGB: harmonized=6, local4=6
+  MLP: harmonized=5, local4=6
+  RF: harmonized=4, local4=6
+
+Input files:
+  datasets/UNSW-NB15/results/operational/predictive_consistency_definitive.csv
+  datasets/CICIDS2017/results/operational/predictive_consistency.csv
+  datasets/CSE-CIC-IDS2018/results/operational/predictive_consistency.csv
+  datasets/UNSW-NB15/results/operational/pareto_input_definitive.csv
+  datasets/UNSW-NB15/results/operational/batch_inference_summary_definitive.csv
+  datasets/CICIDS2017/results/operational/pareto_input.csv
+  datasets/CICIDS2017/results/operational/operational_inference_batches.csv
+  datasets/CSE-CIC-IDS2018/results/operational/pareto_input.csv
+
+INTERPRETATION NOTE:
+P1 is the most directly comparable stage across datasets. P2/P3 comparisons
+across datasets are rank/sensitivity summaries only; they must not be described
+as identical experimental interventions or causal leakage effects.
+
+STEP12_CROSS_DATASET_OK=True
+STEP12_PAPER_ARTIFACTS_OK=True

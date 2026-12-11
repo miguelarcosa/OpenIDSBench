@@ -1,0 +1,28 @@
+\begin{table}[htbp]
+\centering
+\caption{Effect of the UNSW-NB15 cleaning and exact decontamination procedure.}
+\label{tab:unsw_cleaning}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Indicator} & \textbf{Training} & \textbf{Testing} \\
+\midrule
+Original rows & 175,341 & 82,332 \\
+Removed: conflicting predictor vectors & 1,224 & 534 \\
+Removed: internal duplicates & 73,487 & 28,135 \\
+Removed: train--test predictor overlap & -- & 1,023 \\
+\midrule
+Final rows & 100,630 & 52,640 \\
+Total rows removed & 74,711 (42.61\%) &
+29,692 (36.06\%) \\
+\midrule
+Final benign samples & 51,646 (51.32\%) &
+33,662 (63.95\%) \\
+Final attack samples & 48,984 (48.68\%) &
+18,978 (36.05\%) \\
+\midrule
+Remaining conflicting vectors & \multicolumn{2}{c}{0} \\
+Remaining internal duplicates & 0 & 0 \\
+Remaining train--test predictor overlap & \multicolumn{2}{c}{0} \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,2 @@
+dataset,step,wall_time_s,process_cpu_time_s,rss_start_mb,rss_end_mb,peak_rss_mb,delta_peak_rss_mb,python_version,pandas_version,numpy_version,scikit_learn_version
+CICIDS2017,03_build_splits,444.8287222108338,451.89,150.8359375,4449.95703125,6358.6171875,6207.78125,3.11.17,3.1.0,2.4.6,1.9.1

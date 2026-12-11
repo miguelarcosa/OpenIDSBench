@@ -1,0 +1,28 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    width=0.9\linewidth,
+    height=7cm,
+    ylabel={Exact shared predictor vectors},
+    symbolic x coords={P1 Random,P2 Official,P3 Clean official},
+    xtick=data,
+    bar width=12pt,
+    legend style={at={(0.5,-0.18)},anchor=north,legend columns=3},
+    grid=major,
+    nodes near coords,
+    nodes near coords align={vertical}
+]
+\addplot table[col sep=comma,x=protocol,y=train_validation]
+{../figure_data/fig_unsw_protocol_overlap.csv};
+\addplot table[col sep=comma,x=protocol,y=train_test]
+{../figure_data/fig_unsw_protocol_overlap.csv};
+\addplot table[col sep=comma,x=protocol,y=validation_test]
+{../figure_data/fig_unsw_protocol_overlap.csv};
+\legend{Train--Validation,Train--Test,Validation--Test}
+\end{axis}
+\end{tikzpicture}
+\caption{Exact predictor-vector overlap across UNSW-NB15 evaluation partitions.}
+\label{fig:unsw_protocol_overlap}
+\end{figure}

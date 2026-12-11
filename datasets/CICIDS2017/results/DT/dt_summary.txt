@@ -1,0 +1,9 @@
+OpenIDSBench - CICIDS2017 - Step 06 Decision Tree
+============================================================================
+P1: HPO on frozen random validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of Monday-Wednesday; refit on all Monday-Wednesday.
+Thursday: OOD diagnostic only for P2/P3. Friday: final test.
+
+P1_random: criterion=entropy, depth=20, leaf=1, cw=None, selection_MCC=0.997523, OOD_val_MCC=0.998282, test_MCC=0.997337, F1=0.997861, Recall=0.998482, FPR=0.000677, FNR=0.001518, nodes=1533
+P2_cross_day: criterion=entropy, depth=20, leaf=1, cw=balanced, selection_MCC=0.999315, OOD_val_MCC=0.902392, test_MCC=0.430014, F1=0.435711, Recall=0.278621, FPR=0.000212, FNR=0.721379, nodes=825
+P3_clean_cross_day: criterion=entropy, depth=None, leaf=1, cw=None, selection_MCC=0.999318, OOD_val_MCC=0.887510, test_MCC=0.518394, F1=0.538669, Recall=0.368702, FPR=0.000138, FNR=0.631298, nodes=743

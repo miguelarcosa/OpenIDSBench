@@ -1,0 +1,18 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "model": "RandomForest",
+  "protocol": "P1_random",
+  "hpo_seed": 0,
+  "n_estimators": 300,
+  "criterion": "gini",
+  "max_depth": 20,
+  "max_features": 0.5,
+  "min_samples_leaf": 5,
+  "class_weight": null,
+  "bootstrap": true,
+  "random_state": 0,
+  "n_jobs_predictive": -1,
+  "selection_metric": "MCC",
+  "validation_mcc": 0.9644255088288086,
+  "decision_threshold": 0.5
+}

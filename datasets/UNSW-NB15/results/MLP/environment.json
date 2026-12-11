@@ -1,0 +1,52 @@
+{
+  "utc_timestamp": "2026-10-27T23:56:06.560237+00:00",
+  "python_version": "3.11.17",
+  "platform": "Linux-6.17.0-14-generic-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.0",
+  "scipy_version": "1.17.1",
+  "scikit_learn_version": "1.9.1",
+  "decision_threshold": 0.5,
+  "hpo_seed": 0,
+  "final_seeds": [
+    0,
+    42,
+    1337,
+    2026,
+    9999
+  ],
+  "hidden_layer_sizes": [
+    [
+      128
+    ],
+    [
+      128,
+      64
+    ],
+    [
+      256,
+      128
+    ]
+  ],
+  "alphas": [
+    0.0001,
+    0.001
+  ],
+  "learning_rates": [
+    0.001,
+    0.0005
+  ],
+  "sample_weight_modes": [
+    "none",
+    "balanced"
+  ],
+  "solver": "adam",
+  "activation": "relu",
+  "batch_size": 512,
+  "max_iter": 200,
+  "early_stopping": true,
+  "validation_fraction": 0.1,
+  "n_iter_no_change": 15,
+  "tol": 0.0001,
+  "operational_benchmark_deferred": true
+}

@@ -1,0 +1,7 @@
+stage,split,rows_before,rows_removed,rows_after
+within_split_dedup,train,1535408,8275,1527133
+within_split_dedup,validation,416657,4065,412592
+within_split_dedup,test,620783,5477,615306
+cross_split_overlap_removal,validation,412592,14482,398110
+cross_split_overlap_removal_vs_train,test,615306,15230,600076
+cross_split_overlap_removal_vs_validation,test,600076,4353,595723

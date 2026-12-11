@@ -1,0 +1,6 @@
+model,P1_random,P2_cross_day,P3_clean_cross_day
+LR,5,5,5
+DT,3,4,2
+RF,2,3,4
+XGB,1,2,3
+MLP,4,1,1

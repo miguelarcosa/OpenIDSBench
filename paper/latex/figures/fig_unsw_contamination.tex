@@ -1,0 +1,30 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    xbar,
+    width=0.95\linewidth,
+    height=7cm,
+    xlabel={Count},
+    symbolic y coords={
+        Conflicting exact predictor vectors,
+        Unique predictor vectors shared train-test,
+        Unique predictor+label vectors shared train-test,
+        Test rows with predictors present in train,
+        Test rows with predictors+label present in train
+    },
+    ytick=data,
+    nodes near coords,
+    enlarge y limits=0.12,
+    grid=major
+]
+\addplot table[
+    col sep=comma,
+    x=value,
+    y=indicator
+]{../figure_data/fig_unsw_contamination.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{Exact duplication, conflict, and train--test overlap indicators identified during the UNSW-NB15 source-data audit.}
+\label{fig:unsw_contamination}
+\end{figure}

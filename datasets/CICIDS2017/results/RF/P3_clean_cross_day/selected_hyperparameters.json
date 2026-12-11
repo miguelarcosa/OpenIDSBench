@@ -1,0 +1,23 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "RandomForestClassifier",
+  "protocol": "P3_clean_cross_day",
+  "n_estimators": 300,
+  "criterion": "gini",
+  "max_depth": 40,
+  "max_features": 0.5,
+  "min_samples_leaf": 1,
+  "class_weight": "balanced_subsample",
+  "bootstrap": true,
+  "hpo_seed": 0,
+  "final_seeds": [
+    0,
+    42,
+    1337,
+    2026,
+    9999
+  ],
+  "selection_metric": "MCC",
+  "selection_source": "internal_stratified_15pct_of_mon_wed",
+  "n_jobs_predictive": -1
+}

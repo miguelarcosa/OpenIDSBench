@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{MLP structural and training complexity on CSE-CIC-IDS2018, averaged over five final seeds.}
+\label{tab:csecic2018_mlp_complexity}
+\small
+\begin{tabular}{llrrrrrl}
+\toprule
+Protocol & Architecture & Features & Parameters & Iter. & Final loss & Size (MB) & Converged \\
+\midrule
+P1\_random & 256-128 & 70 & 51201 & 19.6 & 0.045753 & 0.464 & True \\
+P2\_cross\_day & 256-128 & 68 & 50689 & 24.6 & 0.001313 & 0.343 & True \\
+P3\_clean\_cross\_day & 256-128 & 68 & 50689 & 28.4 & 0.001867 & 0.371 & True \\
+\bottomrule
+\end{tabular}
+\end{table*}

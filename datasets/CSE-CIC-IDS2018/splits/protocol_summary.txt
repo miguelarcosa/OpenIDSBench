@@ -1,0 +1,25 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 03 Frozen Protocols
+==============================================================================
+
+P1_random: pooled structurally-valid raw corpus; exact binary-stratified 70/15/15; seed=0.
+P2_cross_day: train=14,15,16,20,21 Feb; OOD=22,23 Feb; test=28 Feb,1,2 Mar.
+P3_clean_cross_day: same blocks using Step-02 cleaned sources, within-block exact dedup,
+predictor-only train -> OOD -> test decontamination.
+
+P1_random / train: rows=11,363,060, benign=9,439,296, attack=1,923,764, attack_fraction=0.169300
+P1_random / validation: rows=2,434,941, benign=2,022,706, attack=412,235, attack_fraction=0.169300
+P1_random / test: rows=2,434,942, benign=2,022,706, attack=412,236, attack_fraction=0.169300
+P2_cross_day / train: rows=12,143,047, benign=9,843,865, attack=2,299,182, attack_fraction=0.189341
+P2_cross_day / ood: rows=2,097,150, benign=2,096,222, attack=928, attack_fraction=0.000443
+P2_cross_day / test: rows=1,992,746, benign=1,544,621, attack=448,125, attack_fraction=0.224878
+P3_clean_cross_day / train: rows=8,780,099, benign=7,713,493, attack=1,066,606, attack_fraction=0.121480
+P3_clean_cross_day / ood: rows=1,661,355, benign=1,660,499, attack=856, attack_fraction=0.000515
+P3_clean_cross_day / test: rows=1,503,665, benign=1,240,854, attack=262,811, attack_fraction=0.174780
+
+P3 DECONTAMINATION:
+train: input=8,832,292, within_block_duplicates_removed=52,193, prior_block_overlap_removed=0, output=8,780,099
+ood: input=1,817,235, within_block_duplicates_removed=15,265, prior_block_overlap_removed=140,615, output=1,661,355
+test: input=1,569,109, within_block_duplicates_removed=21,661, prior_block_overlap_removed=43,783, output=1,503,665
+
+Wall time seconds: 1247.300
+ALL_INVARIANTS_OK=True

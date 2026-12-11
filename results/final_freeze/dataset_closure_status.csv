@@ -1,0 +1,4 @@
+dataset,dataset_path,dataset_realpath,dataset_is_symlink,consistency_file,consistency_rows,consistency_all_true,pareto_file,pareto_rows,closed
+UNSW-NB15,datasets/UNSW-NB15,/home/miguel/Documentos/OpenIDSBench/datasets/UNSW-NB15,False,datasets/UNSW-NB15/results/operational/predictive_consistency_definitive.csv,15,True,datasets/UNSW-NB15/results/operational/pareto_input_definitive.csv,15,True
+CICIDS2017,datasets/CICIDS2017,/home/miguel/Documentos/OpenIDSBench/datasets/CICIDS2017,False,datasets/CICIDS2017/results/operational/predictive_consistency.csv,15,True,datasets/CICIDS2017/results/operational/pareto_input.csv,15,True
+CSE-CIC-IDS2018,datasets/CSE-CIC-IDS2018,/media/miguel/863fcf00-ca42-47c2-885f-0ff88533bafa/OpenIDSBench-data/datasets/CSE-CIC-IDS2018,True,datasets/CSE-CIC-IDS2018/results/operational/predictive_consistency.csv,15,True,datasets/CSE-CIC-IDS2018/results/operational/pareto_input.csv,15,True

@@ -1,0 +1,6 @@
+model,harmonized_pareto_blocks,local4_pareto_blocks,total_blocks,harmonized_pareto_fraction,local4_pareto_fraction
+DT,9,9,9,1.0,1.0
+LR,7,9,9,0.7777777777777778,1.0
+MLP,5,6,9,0.5555555555555556,0.6666666666666666
+RF,4,6,9,0.4444444444444444,0.6666666666666666
+XGB,6,6,9,0.6666666666666666,0.6666666666666666

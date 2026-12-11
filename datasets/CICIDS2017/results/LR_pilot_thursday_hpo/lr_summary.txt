@@ -1,0 +1,22 @@
+OpenIDSBench - CICIDS2017 - Step 05 Logistic Regression
+==============================================================================
+
+MODEL SELECTION
+Primary selection metric: validation MCC
+C grid: 0.01, 0.1, 1, 10, 100
+class_weight: None, balanced
+Decision threshold: 0.5 (not tuned)
+Final model refit: train + validation
+
+RESULTS
+P1_random: C=100.0, class_weight=None, val_MCC=0.820157, test_MCC=0.818645, F1=0.853988, Recall=0.845984, FPR=0.033185, FNR=0.154016
+P2_cross_day: C=0.1, class_weight=None, val_MCC=-0.005787, test_MCC=0.429714, F1=0.441074, Recall=0.283813, FPR=0.002165, FNR=0.716187
+P3_clean_cross_day: C=0.1, class_weight=None, val_MCC=0.001788, test_MCC=0.517631, F1=0.539584, Recall=0.370046, FPR=0.000911, FNR=0.629954
+
+GENERALIZATION GAP (validation MCC - test MCC)
+P1_random: 0.001511
+P2_cross_day: -0.435500
+P3_clean_cross_day: -0.515843
+
+NOTE
+Predictive trace timings/RSS are diagnostic only. Final operational metrics will be measured separately in isolated processes.

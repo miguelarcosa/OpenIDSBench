@@ -1,0 +1,24 @@
+{
+  "protocol": "P3_clean_cross_day",
+  "phase": "final",
+  "fit_split": "train",
+  "train_source": {
+    "path": "/media/miguel/863fcf00-ca42-47c2-885f-0ff88533bafa/OpenIDSBench-data/datasets/CSE-CIC-IDS2018/preprocessed/P3_clean_cross_day/final/X_train.npy",
+    "size_bytes": 2388187056,
+    "mtime_ns": 1795034799117949266
+  },
+  "train_shape": [
+    8780099,
+    68
+  ],
+  "dtype_output": "float32",
+  "standard_scaler": {
+    "with_mean": true,
+    "with_std": true
+  },
+  "splits": [
+    "train",
+    "ood",
+    "test"
+  ]
+}

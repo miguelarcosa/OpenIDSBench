@@ -1,0 +1,30 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 06 Decision Tree
+==============================================================================
+
+MODEL SELECTION
+Primary selection metric: validation MCC
+criterion: gini, entropy
+max_depth: 10, 20, None
+min_samples_leaf: 1, 5, 10
+class_weight: None, balanced
+random_state: 0
+Decision threshold: 0.5 (not tuned)
+
+FINAL TEST RESULTS
+P1_random: criterion=gini, depth=20, leaf=10, class_weight=None, MCC=0.964221, F1=0.969697, Precision=0.996529, Recall=0.944272, ROC-AUC=0.990183, AP=0.980256, FPR=0.000670, FNR=0.055728, nodes=15281
+P2_cross_day: criterion=entropy, depth=None, leaf=1, class_weight=balanced, MCC=-0.002502, F1=0.000000, Precision=0.000000, Recall=0.000000, ROC-AUC=0.499986, AP=0.224878, FPR=0.000028, FNR=1.000000, nodes=237
+P3_clean_cross_day: criterion=entropy, depth=20, leaf=5, class_weight=None, MCC=0.008449, F1=0.001458, Precision=0.340426, Recall=0.000731, ROC-AUC=0.500206, AP=0.174908, FPR=0.000300, FNR=0.999269, nodes=211
+
+OOD DIAGNOSTIC RESULTS (NOT USED FOR HPO)
+P2_cross_day: MCC=0.042332, F1=0.010604, Recall=0.005388, FPR=0.000005, FNR=0.994612, AP=0.002236
+P3_clean_cross_day: MCC=0.071203, F1=0.022753, Recall=0.011682, FPR=0.000008, FNR=0.988318, AP=0.009496
+
+NOTE:
+- P1 validation-to-test difference is an IID comparison.
+- P2/P3 validation-to-test values are selection-to-test differences
+  under source/day/attack-family shift, not pure IID gaps.
+- pr_auc is sklearn average_precision_score.
+- Fit times are trace-only, not the final operational benchmark.
+
+Total wall time seconds: 26781.106
+STEP06_DT_OK=True

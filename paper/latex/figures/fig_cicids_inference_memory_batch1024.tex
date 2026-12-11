@@ -1,0 +1,26 @@
+\begin{figure*}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    bar width=7pt,
+    width=0.95\textwidth,
+    height=8cm,
+    ylabel={Peak RSS (MB)},
+    symbolic x coords={P1_random,P2_cross_day,P3_clean_cross_day},
+    xtick=data,
+    xticklabels={P1 random,P2 cross-day,P3 clean cross-day},
+    grid=major,
+    legend style={at={(0.5,1.03)},anchor=south,legend columns=5},
+]
+\addplot table[x=protocol,y=LR,col sep=comma]{paper/figure_data/fig_cicids_inference_memory_batch1024.csv};
+\addplot table[x=protocol,y=DT,col sep=comma]{paper/figure_data/fig_cicids_inference_memory_batch1024.csv};
+\addplot table[x=protocol,y=RF,col sep=comma]{paper/figure_data/fig_cicids_inference_memory_batch1024.csv};
+\addplot table[x=protocol,y=XGB,col sep=comma]{paper/figure_data/fig_cicids_inference_memory_batch1024.csv};
+\addplot table[x=protocol,y=MLP,col sep=comma]{paper/figure_data/fig_cicids_inference_memory_batch1024.csv};
+\legend{LR,DT,RF,XGB,MLP}
+\end{axis}
+\end{tikzpicture}
+\caption{CICIDS2017 controlled inference-memory footprint at batch size 1024.}
+\label{fig:cicids-inference-memory-1024}
+\end{figure*}

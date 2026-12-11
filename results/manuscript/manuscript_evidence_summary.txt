@@ -1,0 +1,9 @@
+OpenIDSBench - Step 14 Manuscript Evidence Map
+========================================================================
+Title: OpenIDSBench: A Reproducible Multi-Dataset Benchmark for AI-Based Intrusion Detection under Enterprise Operational Constraints
+Evidence entries: 20
+Key findings: 9
+Tables/figures planned: 10
+All evidence files present: True
+
+STEP14_MANUSCRIPT_EVIDENCE_OK=True

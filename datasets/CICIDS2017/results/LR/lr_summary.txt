@@ -1,0 +1,9 @@
+OpenIDSBench - CICIDS2017 - Step 05 LR v2
+========================================================================
+P1: HPO on frozen validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of Monday-Wednesday; refit on all Monday-Wednesday.
+Thursday: OOD diagnostic only for P2/P3. Friday: final test.
+
+P1_random: selection_MCC=0.820157, Thursday_MCC=0.819323, test_MCC=0.818645, F1=0.853988, Recall=0.845984, FPR=0.033185, FNR=0.154016
+P2_cross_day: selection_MCC=0.932314, Thursday_MCC=-0.006162, test_MCC=0.515768, F1=0.587528, Recall=0.427155, FPR=0.018773, FNR=0.572845
+P3_clean_cross_day: selection_MCC=0.957034, Thursday_MCC=0.000790, test_MCC=0.541620, F1=0.570903, Recall=0.400225, FPR=0.001087, FNR=0.599775

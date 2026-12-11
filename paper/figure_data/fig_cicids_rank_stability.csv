@@ -1,0 +1,4 @@
+protocol,LR,DT,RF,XGB,MLP
+P1_random,5.0,3.0,2.0,1.0,4.0
+P2_cross_day,1.0,3.0,2.0,4.0,5.0
+P3_clean_cross_day,1.0,2.0,5.0,3.0,4.0

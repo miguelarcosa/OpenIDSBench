@@ -1,0 +1,28 @@
+\begin{table*}[htbp]
+\centering
+\caption{CICIDS2017 selection-to-test performance drop. This is not interpreted as a pure generalization gap because final models are refit after model selection.}
+\label{tab:cicids-selection-test-drop}
+\begin{tabular}{llrrrr}
+\toprule
+Protocol & Model & Selection MCC & OOD/diagnostic MCC & Test MCC & Selection--test drop \\
+\midrule
+P1 random & MLP & 0.9877 & 0.9845 & 0.9845 & 0.0032 \\
+P1 random & LR & 0.8202 & 0.8193 & 0.8186 & 0.0015 \\
+P1 random & DT & 0.9975 & 0.9983 & 0.9973 & 0.0002 \\
+P1 random & XGB & 0.9978 & 0.9983 & 0.9977 & 0.0001 \\
+P1 random & RF & 0.9977 & 0.9983 & 0.9976 & 0.0001 \\
+\midrule
+P2 cross-day & MLP & 0.9883 & 0.0683 & 0.3447 & 0.6436 \\
+P2 cross-day & XGB & 0.9995 & 0.8941 & 0.4279 & 0.5716 \\
+P2 cross-day & DT & 0.9993 & 0.9024 & 0.4300 & 0.5693 \\
+P2 cross-day & RF & 0.9994 & 0.9012 & 0.4345 & 0.5648 \\
+P2 cross-day & LR & 0.9323 & -0.0062 & 0.5158 & 0.4165 \\
+\midrule
+P3 clean cross-day & RF & 0.9995 & 0.9070 & 0.2648 & 0.7346 \\
+P3 clean cross-day & MLP & 0.9949 & 0.1125 & 0.4305 & 0.5644 \\
+P3 clean cross-day & XGB & 0.9996 & 0.8990 & 0.4871 & 0.5125 \\
+P3 clean cross-day & DT & 0.9993 & 0.8875 & 0.5184 & 0.4809 \\
+P3 clean cross-day & LR & 0.9570 & 0.0008 & 0.5416 & 0.4154 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,4 @@
+dataset,model,protocol,n_features,tree_depth,n_leaves,n_nodes
+CSE-CIC-IDS2018,DecisionTree,P1_random,70,20,7641,15281
+CSE-CIC-IDS2018,DecisionTree,P2_cross_day,68,27,119,237
+CSE-CIC-IDS2018,DecisionTree,P3_clean_cross_day,68,20,106,211

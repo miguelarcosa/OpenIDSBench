@@ -1,0 +1,6 @@
+protocol,model,mcc,train_s,infer_ram_mb,model_mb,lat_us,throughput
+P2 Official,LR,0.6416,14.36,201.64,0.0013,67.31,44174434
+P2 Official,DT,0.7398,3.55,198.46,0.0925,55.13,28685529
+P2 Official,RF,0.7515,467.91,613.73,40.1929,6820.1,91194
+P2 Official,XGB,0.7525,5.97,339.57,4.4507,283.37,205407
+P2 Official,MLP,0.7266,49.75,320.62,0.8904,71.57,651721

@@ -1,0 +1,38 @@
+{
+  "freeze_version": "OpenIDSBench-v1.0-experimental-freeze",
+  "freeze_utc": "2026-12-10T16:51:41.248313+00:00",
+  "datasets": [
+    "UNSW-NB15",
+    "CICIDS2017",
+    "CSE-CIC-IDS2018"
+  ],
+  "models": [
+    "LR",
+    "DT",
+    "RF",
+    "XGB",
+    "MLP"
+  ],
+  "dataset_closure_all_true": true,
+  "step12_manifest": "results/cross_dataset/paper_artifacts_manifest.csv",
+  "paper_manifests": [
+    "datasets/CSE-CIC-IDS2018/results/DT/paper_artifacts_manifest.csv",
+    "datasets/CSE-CIC-IDS2018/results/MLP/paper_artifacts_manifest.csv",
+    "datasets/CSE-CIC-IDS2018/results/RF/paper_artifacts_manifest.csv",
+    "datasets/CSE-CIC-IDS2018/results/XGB/paper_artifacts_manifest.csv",
+    "datasets/CSE-CIC-IDS2018/results/operational/paper_artifacts_manifest.csv",
+    "datasets/CSE-CIC-IDS2018/results/predictive_consolidated/paper_artifacts_manifest.csv",
+    "results/cross_dataset/paper_artifacts_manifest.csv"
+  ],
+  "verified_paper_artifacts_count": 107,
+  "freeze_inventory_file_count": 1204,
+  "freeze_inventory_total_bytes": 27788074276,
+  "canonical_hash_list": "results/final_freeze/SHA256SUMS.txt",
+  "environment_snapshot": "results/final_freeze/environment_snapshot.json",
+  "git_head": "ERROR(128): fatal: no es un repositorio git (ni ninguno de los directorios superiores): .git",
+  "git_dirty": false,
+  "closure_markers": {
+    "STEP13_FINAL_FREEZE_OK": true,
+    "OPENIDSBENCH_EXPERIMENTAL_PHASE_CLOSED": true
+  }
+}

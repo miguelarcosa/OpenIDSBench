@@ -1,0 +1,4 @@
+dataset,model,protocol,n_seeds,n_input_features,architecture,n_layers_mean,n_layers_std,n_hidden_layers_mean,n_hidden_layers_std,hidden_neurons_total_mean,hidden_neurons_total_std,weight_parameters_mean,weight_parameters_std,bias_parameters_mean,bias_parameters_std,trainable_parameters_mean,trainable_parameters_std,n_iter_mean,n_iter_std,final_loss_mean,final_loss_std,converged_before_max_iter_all
+UNSW-NB15,MLP,P1_random,5,196,256-128,4.0,0.0,2.0,0.0,384.0,0.0,83072.0,0.0,385.0,0.0,83457.0,0.0,70.4,17.7426040929735,0.1124856799270774,0.003771659452790369,True
+UNSW-NB15,MLP,P2_official,5,194,256-128,4.0,0.0,2.0,0.0,384.0,0.0,82560.0,0.0,385.0,0.0,82945.0,0.0,64.4,16.801785619391765,0.09044763906223754,0.004974231389785699,True
+UNSW-NB15,MLP,P3_clean_official,5,193,128-64,4.0,0.0,2.0,0.0,192.0,0.0,32960.0,0.0,193.0,0.0,33153.0,0.0,54.2,14.515508947329405,0.1527887620641521,0.0036785873752353477,True

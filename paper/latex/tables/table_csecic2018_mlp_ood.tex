@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering
+\caption{MLP OOD diagnostic performance on CSE-CIC-IDS2018 over five seeds. The OOD partition is never used for model selection or scaling.}
+\label{tab:csecic2018_mlp_ood}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Protocol & MCC [95\% CI] & F1 & Precision & Recall & ROC-AUC & AP & FPR & FNR \\
+\midrule
+P2\_cross\_day & 0.0491 [-0.0089, 0.1072] & 0.0420 & 0.0885 & 0.027586 & 0.5758 & 0.0225 & 0.000115 & 0.972414 \\
+P3\_clean\_cross\_day & 0.0554 [-0.0316, 0.1424] & 0.0481 & 0.0969 & 0.032243 & 0.6147 & 0.0274 & 0.000131 & 0.967757 \\
+\bottomrule
+\end{tabular}
+\end{table*}

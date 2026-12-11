@@ -1,0 +1,27 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    width=\linewidth,
+    height=6.5cm,
+    ylabel={Selection MCC $-$ test MCC},
+    symbolic x coords={P1_random,P2_cross_day,P3_clean_cross_day},
+    xtick=data,
+    xticklabels={P1 random,P2 cross-day,P3 clean cross-day},
+    ymin=0,
+    ymax=0.8,
+    grid=major,
+    nodes near coords,
+    nodes near coords align={vertical},
+]
+\addplot table[
+    x=protocol,
+    y=selection_minus_test_mcc,
+    col sep=comma
+]{paper/figure_data/fig_cicids_mlp_generalization_gap.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{CICIDS2017 MLP generalization gap across evaluation protocols.}
+\label{fig:cicids-mlp-gap}
+\end{figure}

@@ -1,0 +1,4 @@
+dataset,model,protocol,tree_depth,n_leaves,node_count,n_input_features
+UNSW-NB15,DecisionTree,P1_random,20,2714,5427,196
+UNSW-NB15,DecisionTree,P2_official,20,3025,6049,194
+UNSW-NB15,DecisionTree,P3_clean_official,20,1201,2401,193

@@ -1,0 +1,2 @@
+dataset,model,protocol,selection_source,final_refit_source,final_fit_time_s,thursday_inference_time_s,test_inference_time_s,test_throughput_rows_s,final_converged,final_n_iter,convergence_warning,model_size_mb,python_version,numpy_version,scikit_learn_version
+CICIDS2017,LR,P3_clean_cross_day,internal_stratified_15pct_of_mon_wed,all_mon_wed_train,28.542693482944742,0.01672764797694981,0.011434675892814994,52097934.87669589,True,390,,0.0007953643798828125,3.11.17,2.4.6,1.9.1

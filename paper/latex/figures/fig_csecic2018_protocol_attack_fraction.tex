@@ -1,0 +1,29 @@
+\begin{figure*}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    width=0.97\textwidth,
+    height=8cm,
+    ylabel={Attack fraction},
+    symbolic x coords={
+        P1-train,P1-validation,P1-test,
+        P2-train,P2-ood,P2-test,
+        P3-train,P3-ood,P3-test
+    },
+    xtick=data,
+    x tick label style={rotate=45,anchor=east},
+    ymin=0,
+    ymax=0.30,
+    grid=major,
+]
+\addplot table[
+    x=plot_label,
+    y=attack_fraction,
+    col sep=comma
+]{paper/figure_data/fig_csecic2018_protocol_attack_fraction.csv};
+\end{axis}
+\end{tikzpicture}
+\caption{Attack prevalence across the frozen CSE-CIC-IDS2018 protocol splits.}
+\label{fig:csecic2018-protocol-attack-fraction}
+\end{figure*}

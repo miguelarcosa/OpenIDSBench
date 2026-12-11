@@ -1,0 +1,40 @@
+# OpenIDSBench GitHub exclusions
+**/raw/
+**/interim/
+**/preprocessed/
+**/predictions/
+**/models/
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.parquet
+*.feather
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+exports/
+
+# Full derived split data
+**/splits/P1_*/*.csv
+**/splits/P2_*/*.csv
+**/splits/P3_*/*.csv
+
+# Full prediction outputs
+**/test_predictions.csv
+
+# Serialized trained XGBoost models
+**/XGB_*_seed0.json
+**/model_seed0.json

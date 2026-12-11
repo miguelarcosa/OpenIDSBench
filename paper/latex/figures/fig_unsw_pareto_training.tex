@@ -1,0 +1,12 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=.92\linewidth,height=7cm,xmode=log,xlabel={Training time (s, log scale)},ylabel={MCC},ymin=.5,ymax=.93,grid=major,legend style={at={(.5,-.2)},anchor=north,legend columns=3}]
+\addplot+[only marks] table[col sep=comma,x=train_s,y=mcc]{../figure_data/fig_unsw_pareto_p1.csv};\addlegendentry{P1 Random}
+\addplot+[only marks] table[col sep=comma,x=train_s,y=mcc]{../figure_data/fig_unsw_pareto_p2.csv};\addlegendentry{P2 Official}
+\addplot+[only marks] table[col sep=comma,x=train_s,y=mcc]{../figure_data/fig_unsw_pareto_p3.csv};\addlegendentry{P3 Clean official}
+\end{axis}
+\end{tikzpicture}
+\caption{Predictive performance versus training time on UNSW-NB15.}
+\label{fig:unsw_pareto_training}
+\end{figure}

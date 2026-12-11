@@ -1,0 +1,2 @@
+dataset,rows,predictor_columns_before_exclusion_review,conflicting_binary_predictor_fingerprints,rows_affected_by_binary_conflicts
+CICIDS2017,2830743,78,698,7020

@@ -1,0 +1,22 @@
+{
+  "dataset": "UNSW-NB15",
+  "model": "XGB",
+  "protocol": "P3_clean_official",
+  "phase": "train",
+  "repetition": 1,
+  "seed": 0,
+  "n_fit": 100630,
+  "n_features": 193,
+  "wall_time_s": 4.218394899973646,
+  "process_cpu_time_s": 4.26,
+  "rss_start_mb": 206.48046875,
+  "rss_end_mb": 357.97265625,
+  "peak_rss_mb": 399.6171875,
+  "delta_peak_rss_mb": 193.13671875,
+  "model_path": "/home/miguel/Documentos/OpenIDSBench/datasets/UNSW-NB15/results/operational/models/XGB_P3_clean_official_seed0.joblib",
+  "model_size_mb": 1.1294689178466797,
+  "python_version": "3.11.17",
+  "scikit_learn_version": "1.9.1",
+  "xgboost_version": "3.2.0",
+  "controlled_threads": 1
+}

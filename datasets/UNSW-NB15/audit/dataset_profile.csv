@@ -1,0 +1,3 @@
+dataset,split,rows,columns,predictive_features,benign_rows,attack_rows,attack_ratio,missing_values_total,infinite_values_total,exact_full_row_duplicates,exact_predictor_label_duplicate_rows,exact_predictor_duplicate_rows
+UNSW-NB15,train,175341,45,42,56000,119341,0.6806223302022916,0,0,0,83792,84049
+UNSW-NB15,test,82332,45,42,37000,45332,0.5506000097167566,0,0,0,34693,34704

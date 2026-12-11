@@ -1,0 +1,33 @@
+\begin{figure*}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.95\textwidth,
+    height=8cm,
+    xmode=log,
+    xlabel={Full-batch throughput (records/s, log scale)},
+    ylabel={Test MCC},
+    grid=major,
+    legend style={at={(0.5,1.03)},anchor=south,legend columns=5},
+]
+\addplot+[only marks,mark=*] table[x=full_batch_throughput_rows_s,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{LR}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_throughput.csv};
+\addplot+[only marks,mark=square*] table[x=full_batch_throughput_rows_s,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{DT}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_throughput.csv};
+\addplot+[only marks,mark=triangle*] table[x=full_batch_throughput_rows_s,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{RF}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_throughput.csv};
+\addplot+[only marks,mark=diamond*] table[x=full_batch_throughput_rows_s,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{XGB}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_throughput.csv};
+\addplot+[only marks,mark=pentagon*] table[x=full_batch_throughput_rows_s,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{MLP}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_throughput.csv};
+\legend{LR,DT,RF,XGB,MLP}
+\end{axis}
+\end{tikzpicture}
+\caption{CICIDS2017 predictive performance versus vectorized inference throughput.}
+\label{fig:cicids-pareto-mcc-throughput}
+\end{figure*}

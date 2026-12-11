@@ -1,0 +1,21 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 10 Predictive Consolidation
+==============================================================================
+
+MCC RANKINGS
+P1_random: XGB > RF > DT > MLP > LR
+P2_cross_day: MLP > XGB > RF > DT > LR
+P3_clean_cross_day: MLP > DT > XGB > RF > LR
+
+KENDALL TAU-B RANK STABILITY
+P1_random vs P2_cross_day: tau-b=0.400000, p=0.483333, n_models=5
+P1_random vs P3_clean_cross_day: tau-b=0.000000, p=1.000000, n_models=5
+P2_cross_day vs P3_clean_cross_day: tau-b=0.600000, p=0.233333, n_models=5
+
+INTERPRETATION NOTE
+- Rankings are relative within each protocol.
+- A first-place rank under P2/P3 does not imply acceptable predictive performance.
+- P2/P3 represent source/day/attack-family shift, not simple chronological IID testing.
+- P2-to-P3 differences reflect cleaning/decontamination sensitivity and changed class composition; they are not causal leakage effects.
+
+STEP10_PREDICTIVE_CONSOLIDATION_OK=True
+STEP10_PAPER_ARTIFACTS_OK=True

@@ -1,0 +1,11 @@
+item,content,section,source,priority
+Table 1,Dataset and protocol design,Methods,dataset-specific manifests/scripts,essential
+Table 2,Cross-dataset MCC ranks,Results,paper/latex/tables/table_openidsbench_cross_dataset_ranks.tex,essential
+Table 3,Friedman/Nemenyi summary,Results,paper/latex/tables/table_openidsbench_friedman_nemenyi.tex,essential
+Table 4,Protocol sensitivity,Results,paper/latex/tables/table_openidsbench_protocol_sensitivity.tex,essential
+Table 5,Pareto frequency,Results,paper/latex/tables/table_openidsbench_pareto_frequency.tex,essential
+Figure 1,OpenIDSBench workflow,Methods,to_be_created_from_protocol_design,essential
+Figure 2,MCC matrix,Results,paper/latex/figures/fig_openidsbench_mcc_matrix.tex,essential
+Figure 3,Average MCC ranks,Results,paper/latex/figures/fig_openidsbench_average_rank.tex,essential
+Figure 4,Protocol-shift degradation,Results,paper/latex/figures/fig_openidsbench_protocol_shift.tex,essential
+Figure 5,Pareto frequency,Results,paper/latex/figures/fig_openidsbench_pareto_frequency.tex,essential

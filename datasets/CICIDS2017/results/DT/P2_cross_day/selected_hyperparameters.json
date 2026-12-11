@@ -1,0 +1,12 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "DecisionTreeClassifier",
+  "protocol": "P2_cross_day",
+  "criterion": "entropy",
+  "max_depth": 20,
+  "min_samples_leaf": 1,
+  "class_weight": "balanced",
+  "selection_metric": "MCC",
+  "selection_source": "internal_stratified_15pct_of_mon_wed",
+  "selection_seed": 0
+}

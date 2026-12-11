@@ -1,0 +1,6 @@
+protocol,model,mcc,train_s,infer_ram_mb,model_mb,lat_us,throughput
+P3 Clean official,LR,0.5611,10.92,191.9,0.0013,66.75,41387634
+P3 Clean official,DT,0.685,2.56,192.81,0.0487,54.69,25831443
+P3 Clean official,RF,0.6836,367.21,592.95,49.2876,6905.16,75072
+P3 Clean official,XGB,0.6818,4.23,334.23,4.4095,283.36,208132
+P3 Clean official,MLP,0.6503,7.85,227.57,0.3559,69.91,1828543

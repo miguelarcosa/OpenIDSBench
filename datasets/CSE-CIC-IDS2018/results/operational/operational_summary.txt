@@ -1,0 +1,38 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 11 Definitive Operational Benchmark
+==============================================================================
+
+Predictive consistency tolerance: abs MCC diff <= 1.0e-05
+All predictive consistency checks: True
+
+P1_random
+  XGB: MCC=0.964676, FNR=0.056605, train=433.560s, latency=295.227us, throughput1024=327060.6 rows/s, infer_peak_RSS=1019.934MB
+  RF: MCC=0.964645, FNR=0.055572, train=48925.283s, latency=6100.845us, throughput1024=95209.5 rows/s, infer_peak_RSS=1430.352MB
+  DT: MCC=0.964221, FNR=0.055728, train=484.229s, latency=49.089us, throughput1024=14266402.3 rows/s, infer_peak_RSS=851.188MB
+  MLP: MCC=0.962926, FNR=0.058070, train=7297.885s, latency=111.865us, throughput1024=28552.8 rows/s, infer_peak_RSS=833.473MB
+  LR: MCC=0.781163, FNR=0.228275, train=2123.801s, latency=56.726us, throughput1024=13900756.7 rows/s, infer_peak_RSS=831.156MB
+
+P2_cross_day
+  MLP: MCC=0.013374, FNR=0.997797, train=25952.609s, latency=141.185us, throughput1024=17099.3 rows/s, infer_peak_RSS=700.238MB
+  XGB: MCC=-0.000081, FNR=0.999955, train=442.578s, latency=158.438us, throughput1024=339790.0 rows/s, infer_peak_RSS=823.023MB
+  RF: MCC=-0.000187, FNR=0.999969, train=30296.532s, latency=6435.909us, throughput1024=90152.6 rows/s, infer_peak_RSS=720.133MB
+  DT: MCC=-0.002502, FNR=1.000000, train=82.143s, latency=49.248us, throughput1024=15614237.0 rows/s, infer_peak_RSS=742.676MB
+  LR: MCC=-0.019646, FNR=0.997275, train=1068.623s, latency=57.256us, throughput1024=13434605.5 rows/s, infer_peak_RSS=697.398MB
+
+P3_clean_cross_day
+  MLP: MCC=0.013567, FNR=0.998034, train=4823.808s, latency=149.945us, throughput1024=15225.9 rows/s, infer_peak_RSS=572.867MB
+  DT: MCC=0.008449, FNR=0.999269, train=54.919s, latency=49.331us, throughput1024=16559845.3 rows/s, infer_peak_RSS=604.398MB
+  XGB: MCC=0.007777, FNR=0.999565, train=255.265s, latency=98.632us, throughput1024=629233.2 rows/s, infer_peak_RSS=685.613MB
+  RF: MCC=0.004575, FNR=0.999638, train=14830.893s, latency=6469.611us, throughput1024=103550.5 rows/s, infer_peak_RSS=599.422MB
+  LR: MCC=-0.011799, FNR=0.996047, train=1030.680s, latency=55.714us, throughput1024=13902778.0 rows/s, infer_peak_RSS=569.988MB
+
+Benchmark revision: 11v2.2-frozen-predictive-artifacts
+Operational policy:
+- fresh OS process per model x protocol x phase
+- one computational thread
+- preprocessing/scaling excluded from training time
+- single-record latency reported separately from batch throughput
+- inference RAM measured with batch=1024
+- Pareto input: maximize MCC and throughput; minimize FNR and inference RAM
+
+STEP11_OPERATIONAL_OK=True
+STEP11_PAPER_ARTIFACTS_OK=True

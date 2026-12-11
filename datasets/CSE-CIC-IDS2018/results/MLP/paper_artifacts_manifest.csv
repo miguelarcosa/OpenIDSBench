@@ -1,0 +1,13 @@
+artifact_type,relative_path
+table,paper/latex/tables/table_csecic2018_mlp_selection.tex
+table,paper/latex/tables/table_csecic2018_mlp_test.tex
+table,paper/latex/tables/table_csecic2018_mlp_ood.tex
+table,paper/latex/tables/table_csecic2018_mlp_complexity.tex
+figure_data,paper/figure_data/fig_csecic2018_mlp_selection_ood_test_mcc.csv
+figure_pdf,paper/figures/pdf/fig_csecic2018_mlp_selection_ood_test_mcc.pdf
+figure_png,paper/figures/png/fig_csecic2018_mlp_selection_ood_test_mcc.png
+figure_tex,paper/latex/figures/fig_csecic2018_mlp_selection_ood_test_mcc.tex
+figure_data,paper/figure_data/fig_csecic2018_mlp_test_recall_fnr.csv
+figure_pdf,paper/figures/pdf/fig_csecic2018_mlp_test_recall_fnr.pdf
+figure_png,paper/figures/png/fig_csecic2018_mlp_test_recall_fnr.png
+figure_tex,paper/latex/figures/fig_csecic2018_mlp_test_recall_fnr.tex

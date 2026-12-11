@@ -1,0 +1,9 @@
+{
+  "protocol": "P1_random",
+  "train_size": 3863440408,
+  "train_mtime_ns": 1795034592303961889,
+  "test_size": 681783888,
+  "test_mtime_ns": 1795034598998961480,
+  "fit_split": "train",
+  "dtype": "float32"
+}

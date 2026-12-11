@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering
+\caption{XGBoost OOD diagnostic performance on CSE-CIC-IDS2018 over five seeds. The OOD partition is never used for hyperparameter selection.}
+\label{tab:csecic2018_xgb_ood}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Protocol & MCC [95\% CI] & F1 & Precision & Recall & ROC-AUC & AP & FPR & FNR \\
+\midrule
+P2\_cross\_day & 0.0510 [0.0353, 0.0667] & 0.0123 & 0.4190 & 0.006250 & 0.9230 & 0.0506 & 0.000004 & 0.993750 \\
+P3\_clean\_cross\_day & 0.2050 [0.1989, 0.2110] & 0.0928 & 0.8570 & 0.049065 & 0.9232 & 0.1406 & 0.000004 & 0.950935 \\
+\bottomrule
+\end{tabular}
+\end{table*}

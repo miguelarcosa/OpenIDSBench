@@ -1,0 +1,4 @@
+protocol,source_data,train_definition,validation_definition,test_definition,cleaning_applied,official_test_preserved,split_seed,interpretation
+P1_random,raw_official_train_plus_test,70% stratified random split of combined raw corpus,15% stratified random split of combined raw corpus,15% stratified random split of combined raw corpus,False,False,0,Conventional random-split evaluation condition
+P2_official,raw_official_train_and_test,85% of raw official training set,15% of raw official training set,raw official test set,False,True,0,Official raw train-test evaluation condition
+P3_clean_official,cleaned_official_train_and_test,85% of cleaned official training set,15% of cleaned official training set,cleaned/decontaminated official test set,True,True,0,Exact-duplicate-controlled and exact-overlap-controlled evaluation condition

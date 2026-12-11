@@ -1,0 +1,33 @@
+\begin{figure*}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.95\textwidth,
+    height=8cm,
+
+    xlabel={Inference peak RSS at batch 1024 (MB)},
+    ylabel={Test MCC},
+    grid=major,
+    legend style={at={(0.5,1.03)},anchor=south,legend columns=5},
+]
+\addplot+[only marks,mark=*] table[x=inference_peak_rss_batch1024_mb,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{LR}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_memory.csv};
+\addplot+[only marks,mark=square*] table[x=inference_peak_rss_batch1024_mb,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{DT}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_memory.csv};
+\addplot+[only marks,mark=triangle*] table[x=inference_peak_rss_batch1024_mb,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{RF}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_memory.csv};
+\addplot+[only marks,mark=diamond*] table[x=inference_peak_rss_batch1024_mb,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{XGB}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_memory.csv};
+\addplot+[only marks,mark=pentagon*] table[x=inference_peak_rss_batch1024_mb,y=test_mcc,col sep=comma,
+    row predicate/.code={\edef\temp{\thisrow{model}}\edef\target{MLP}\ifx\temp\target\else\def\pgfplotstableuserow{}\fi}]
+{paper/figure_data/fig_cicids_pareto_mcc_memory.csv};
+\legend{LR,DT,RF,XGB,MLP}
+\end{axis}
+\end{tikzpicture}
+\caption{CICIDS2017 predictive performance versus standardized inference-memory footprint.}
+\label{fig:cicids-pareto-mcc-memory}
+\end{figure*}

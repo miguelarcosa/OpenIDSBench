@@ -1,0 +1,28 @@
+\begin{table*}[htbp]
+\centering
+\caption{Definitive operational benchmark on UNSW-NB15. Values are medians across three clean-process repetitions.}
+\label{tab:unsw_operational_definitive}
+\begin{tabular}{llrrrrrr}
+\toprule
+Protocol & Model & MCC & Train (s) & Infer RAM (MB) & Model (MB) & Latency ($\mu$s) & Throughput (rows/s)\\
+\midrule
+P1 Random & LR & 0.8011 & 30.88 & 186.87 & 0.0013 & 67.09 & 47,952,042\\
+ & DT & 0.8717 & 5.04 & 187.41 & 0.0945 & 53.83 & 25,071,418\\
+ & RF & \textbf{0.9012} & 726.86 & 808.67 & 59.3786 & 6758.49 & 69,436\\
+ & XGBoost & 0.8948 & 7.32 & 329.16 & 4.3878 & 281.32 & 149,479\\
+ & MLP & 0.8661 & 250.67 & 242.50 & 0.8816 & 98.02 & 51,588\\
+\midrule
+P2 Official & LR & 0.6416 & 14.36 & 201.64 & 0.0013 & 67.31 & 44,174,434\\
+ & DT & 0.7398 & 3.55 & 198.46 & 0.0925 & 55.13 & 28,685,529\\
+ & RF & 0.7515 & 467.91 & 613.73 & 40.1929 & 6820.10 & 91,194\\
+ & XGBoost & \textbf{0.7525} & 5.97 & 339.57 & 4.4507 & 283.37 & 205,407\\
+ & MLP & 0.7266 & 49.75 & 320.62 & 0.8904 & 71.57 & 651,721\\
+\midrule
+P3 Clean official & LR & 0.5611 & 10.92 & 191.90 & 0.0013 & 66.75 & 41,387,634\\
+ & DT & \textbf{0.6850} & \textbf{2.56} & 192.81 & 0.0487 & \textbf{54.69} & 25,831,443\\
+ & RF & 0.6836 & 367.21 & 592.95 & 49.2876 & 6905.16 & 75,072\\
+ & XGBoost & 0.6818 & 4.23 & 334.23 & 4.4095 & 283.36 & 208,132\\
+ & MLP & 0.6503 & 7.85 & 227.57 & 0.3559 & 69.91 & 1,828,543\\
+\bottomrule
+\end{tabular}
+\end{table*}

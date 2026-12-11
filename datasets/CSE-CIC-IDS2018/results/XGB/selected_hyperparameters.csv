@@ -1,0 +1,4 @@
+dataset,model,protocol,hpo_seed,n_estimators,learning_rate,max_depth,min_child_weight,scale_pos_weight_mode,scale_pos_weight,subsample,colsample_bytree,tree_method,validation_mcc,validation_f1,validation_precision,validation_recall,validation_fpr,validation_fnr,validation_roc_auc,validation_pr_auc,decision_threshold
+CSE-CIC-IDS2018,XGBoost,P1_random,0,400,0.1,8,5.0,unity,1.0,0.8,0.8,hist,0.9644038812078822,0.9697913950944229,0.9981947697111632,0.9429597195774255,0.0003475542169746864,0.0570402804225745,0.9926794188533898,0.9840504792162796,0.5
+CSE-CIC-IDS2018,XGBoost,P2_cross_day,0,400,0.1,8,1.0,unity,1.0,0.8,0.8,hist,0.9999964231892055,0.999997100423918,0.9999942008646511,1.0,1.3544813013856344e-06,0.0,0.9999999955639645,0.9999999808462369,0.5
+CSE-CIC-IDS2018,XGBoost,P3_clean_cross_day,0,400,0.1,4,1.0,unity,1.0,0.8,0.8,hist,0.999975099546814,0.999978124248021,0.9999562494531181,1.0,6.050004148574273e-06,0.0,0.999999999827133,0.9999999987498522,0.5

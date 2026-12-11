@@ -1,0 +1,12 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "model": "DecisionTree",
+  "protocol": "P2_cross_day",
+  "criterion": "entropy",
+  "max_depth": null,
+  "min_samples_leaf": 1,
+  "class_weight": "balanced",
+  "random_state": 0,
+  "threshold": 0.5,
+  "selection_metric": "MCC"
+}

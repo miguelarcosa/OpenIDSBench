@@ -1,0 +1,15 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,width=0.96\linewidth,height=8cm,ylabel={Validation--test MCC gap},
+symbolic x coords={LR,DT,RF,XGB,MLP},xtick=data,bar width=7pt,
+legend style={at={(0.5,-0.18)},anchor=north,legend columns=3},grid=major]
+\addplot table[col sep=comma,x=model,y=P1_random]{../figure_data/fig_unsw_all_models_gap.csv};
+\addplot table[col sep=comma,x=model,y=P2_official]{../figure_data/fig_unsw_all_models_gap.csv};
+\addplot table[col sep=comma,x=model,y=P3_clean_official]{../figure_data/fig_unsw_all_models_gap.csv};
+\legend{P1 Random,P2 Official,P3 Clean official}
+\end{axis}
+\end{tikzpicture}
+\caption{Generalization gap by model and evaluation protocol on UNSW-NB15.}
+\label{fig:unsw_all_models_gap}
+\end{figure}

@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+\centering
+\caption{UNSW-NB15 source-data audit and contamination indicators.}
+\label{tab:unsw_audit}
+\begin{tabular}{lrr}
+\toprule
+\textbf{Indicator} & \textbf{Training} & \textbf{Testing} \\
+\midrule
+Rows & 175,341 & 82,332 \\
+Benign samples & 56,000 (31.94\%) & 37,000 (44.94\%) \\
+Attack samples & 119,341 (68.06\%) & 45,332 (55.06\%) \\
+Predictive features & \multicolumn{2}{c}{42} \\
+Constant predictive features & \multicolumn{2}{c}{0} \\
+\midrule
+Removable duplicate rows (predictors + label) & 74,072 (42.24\%) & 28,380 (34.47\%) \\
+Removable duplicate rows (predictors only) & 74,301 (42.38\%) & 28,386 (34.48\%) \\
+\midrule
+Conflicting exact predictor vectors & \multicolumn{2}{c}{414} \\
+Unique predictor vectors shared across train--test & \multicolumn{2}{c}{1,302} \\
+Unique predictor + label vectors shared across train--test & \multicolumn{2}{c}{1,123} \\
+Test rows whose predictors occur in training & \multicolumn{2}{c}{8,541 (10.37\%)} \\
+Test rows whose predictors + label occur in training & \multicolumn{2}{c}{8,245 (10.01\%)} \\
+\bottomrule
+\end{tabular}
+\end{table}

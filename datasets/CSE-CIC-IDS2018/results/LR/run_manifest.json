@@ -1,0 +1,74 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "step": "05_train_lr",
+  "model": "LogisticRegression",
+  "solver": "newton-cg",
+  "penalty": "l2",
+  "C_grid": [
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "class_weight_grid": [
+    "None",
+    "balanced"
+  ],
+  "selection_metric": "MCC",
+  "decision_threshold": 0.5,
+  "threshold_tuned": false,
+  "pr_auc_note": "Column pr_auc is retained for backward compatibility and is computed using sklearn.average_precision_score.",
+  "operational_note": "Fit times are trace-only; controlled operational benchmarking is performed later in isolated processes.",
+  "total_wall_time_s": 14847.745530884014,
+  "models": [
+    {
+      "dataset": "CSE-CIC-IDS2018",
+      "model": "LogisticRegression",
+      "protocol": "P1_random",
+      "solver": "newton-cg",
+      "penalty": "l2",
+      "C": 10.0,
+      "class_weight": "None",
+      "threshold": 0.5,
+      "n_final_fit": 13798001,
+      "n_features": 70,
+      "model_sha256": "8c19f55e260d1add283ec2d3dd5a404fecb796c23fe3f8dc0f41ab4c104b3d8e",
+      "step04_preprocessor_sha256": "82c11368a4b46f31b67c511ed588e0b3831f6d412a5d21ca0701bb3733df5139",
+      "final_fit_time_s_trace": 1241.5277621170972,
+      "convergence_warning": false
+    },
+    {
+      "dataset": "CSE-CIC-IDS2018",
+      "model": "LogisticRegression",
+      "protocol": "P2_cross_day",
+      "solver": "newton-cg",
+      "penalty": "l2",
+      "C": 100.0,
+      "class_weight": "None",
+      "threshold": 0.5,
+      "n_final_fit": 12143047,
+      "n_features": 68,
+      "model_sha256": "5fb834447b0eb69eb2b6e4229efb75491e3b9e2e2e4c9ea2696d917c7250ceda",
+      "step04_preprocessor_sha256": "10da03b2d3b06910333bc9d695170e397dd2708c7cd37568d2b8642d42588b9a",
+      "final_fit_time_s_trace": 364.1593795400113,
+      "convergence_warning": false
+    },
+    {
+      "dataset": "CSE-CIC-IDS2018",
+      "model": "LogisticRegression",
+      "protocol": "P3_clean_cross_day",
+      "solver": "newton-cg",
+      "penalty": "l2",
+      "C": 100.0,
+      "class_weight": "None",
+      "threshold": 0.5,
+      "n_final_fit": 8780099,
+      "n_features": 68,
+      "model_sha256": "6275a741f1d803efc4b527b0d645f403e1ce6c560361260877b3cb06fa22e0d6",
+      "step04_preprocessor_sha256": "23719c17dd4ec7dda7c9f7fd90831ca5d57cfb3cd4e92aaba2bf4213e1946ab1",
+      "final_fit_time_s_trace": 275.7665711690206,
+      "convergence_warning": false
+    }
+  ]
+}

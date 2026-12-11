@@ -1,0 +1,11 @@
+source,source_date,columns,common_columns,common_model_features,source_specific_columns,missing_vs_union
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-14,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-15,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-16,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-20,84,80,78,Flow ID; Src IP; Src Port; Dst IP,
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-21,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-22,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-23,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-28,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,2018-03-01,80,80,78,,Dst IP; Flow ID; Src IP; Src Port
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,2018-03-02,80,80,78,,Dst IP; Flow ID; Src IP; Src Port

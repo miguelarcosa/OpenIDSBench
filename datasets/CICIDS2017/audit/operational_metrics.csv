@@ -1,0 +1,2 @@
+dataset,step,source_files,source_size_mb,rows_processed,wall_time_s,process_cpu_time_s,rss_start_mb,rss_end_mb,peak_rss_mb,delta_peak_rss_mb,throughput_rows_s,python_version,pandas_version,numpy_version,scikit_learn_version
+CICIDS2017,01_audit,8,843.6639394760132,2830743,8.970654675969854,9.0,142.34375,704.03515625,1393.484375,1251.140625,315555.8989003171,3.11.17,3.1.0,2.4.6,1.9.1

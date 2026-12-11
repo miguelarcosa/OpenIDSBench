@@ -1,0 +1,39 @@
+{
+  "freeze_version": "OpenIDSBench-v1.0-experimental-freeze",
+  "freeze_utc": "2026-12-10T16:51:41.248313+00:00",
+  "python_version": "3.11.17",
+  "python_executable": "/home/miguel/miniconda3/envs/openidsbench/bin/python",
+  "platform": "Linux-6.17.0-14-generic-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.0",
+  "scipy_version": "1.17.1",
+  "scikit_learn_version": "1.9.1",
+  "xgboost_version": "3.2.0",
+  "joblib_version": "1.6.0",
+  "psutil_version": "7.2.2",
+  "matplotlib_version": "3.11.2",
+  "git_head": "ERROR(128): fatal: no es un repositorio git (ni ninguno de los directorios superiores): .git",
+  "git_dirty": false,
+  "git_status_porcelain": "ERROR(128): fatal: no es un repositorio git (ni ninguno de los directorios superiores): .git",
+  "datasets": [
+    "UNSW-NB15",
+    "CICIDS2017",
+    "CSE-CIC-IDS2018"
+  ],
+  "models": [
+    "LR",
+    "DT",
+    "RF",
+    "XGB",
+    "MLP"
+  ],
+  "scope": {
+    "datasets": 3,
+    "models": 5,
+    "protocol_stages_per_dataset": 3,
+    "observations": 45,
+    "complete_rank_blocks": 9
+  },
+  "policy": "Step 13 hashes scripts, result metadata/tables, paper artifacts, frozen model artifacts and critical preprocessing metadata. Raw datasets and large NPY/NPZ prediction/feature matrices are not re-hashed; their provenance remains in prior audit/manifests."
+}

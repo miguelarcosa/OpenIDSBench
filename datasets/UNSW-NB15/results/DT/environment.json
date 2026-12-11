@@ -1,0 +1,31 @@
+{
+  "utc_timestamp": "2026-10-27T16:36:13.808901+00:00",
+  "python_version": "3.11.17",
+  "platform": "Linux-6.17.0-14-generic-x86_64-with-glibc2.39",
+  "numpy_version": "2.4.6",
+  "pandas_version": "3.1.0",
+  "scipy_version": "1.17.1",
+  "scikit_learn_version": "1.9.1",
+  "random_state": 0,
+  "decision_threshold": 0.5,
+  "criteria": [
+    "gini",
+    "entropy"
+  ],
+  "max_depths": [
+    5,
+    10,
+    20,
+    30,
+    "None"
+  ],
+  "min_samples_leafs": [
+    1,
+    5,
+    10
+  ],
+  "class_weights": [
+    "None",
+    "balanced"
+  ]
+}

@@ -1,0 +1,32 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    width=0.78\linewidth,
+    height=7cm,
+    ylabel={Number of rows},
+    symbolic x coords={Training,Testing},
+    xtick=data,
+    bar width=18pt,
+    legend style={at={(0.5,-0.18)},anchor=north,legend columns=-1},
+    grid=major,
+    nodes near coords,
+    nodes near coords align={vertical}
+]
+\addplot table[
+    col sep=comma,
+    x=split,
+    y=original
+]{../figure_data/fig_unsw_cleaning_reduction.csv};
+\addplot table[
+    col sep=comma,
+    x=split,
+    y=final
+]{../figure_data/fig_unsw_cleaning_reduction.csv};
+\legend{Original,Cleaned}
+\end{axis}
+\end{tikzpicture}
+\caption{Reduction in UNSW-NB15 sample counts after removal of conflicting exact predictor vectors, internal duplicates, and train--test exact predictor overlap.}
+\label{fig:unsw_cleaning_reduction}
+\end{figure}

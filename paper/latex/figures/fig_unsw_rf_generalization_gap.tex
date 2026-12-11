@@ -1,0 +1,19 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,width=0.88\linewidth,height=7cm,ylabel={MCC},
+    symbolic x coords={P1 Random,P2 Official,P3 Clean official},xtick=data,
+    ymin=0,ymax=1,bar width=14pt,
+    legend style={at={(0.5,-0.18)},anchor=north,legend columns=2},grid=major
+]
+\addplot table[col sep=comma,x=protocol,y=validation_mcc]
+{../figure_data/fig_unsw_rf_generalization_gap.csv};
+\addplot table[col sep=comma,x=protocol,y=test_mcc_mean]
+{../figure_data/fig_unsw_rf_generalization_gap.csv};
+\legend{Validation,Test mean}
+\end{axis}
+\end{tikzpicture}
+\caption{Validation MCC and mean test MCC for Random Forest across UNSW-NB15 evaluation protocols.}
+\label{fig:unsw_rf_generalization_gap}
+\end{figure}

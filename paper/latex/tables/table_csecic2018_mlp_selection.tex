@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{MLP hyperparameters selected by validation MCC on CSE-CIC-IDS2018. For P2 and P3, the OOD split is diagnostic only and is not used for model selection or scaling.}
+\label{tab:csecic2018_mlp_selection}
+\small
+\begin{tabular}{llrrlrrrrrr}
+\toprule
+Protocol & Architecture & Alpha & LR & Weights & Batch & MCC & Recall & FPR & Iter. & Params \\
+\midrule
+P1\_random & 256-128 & 0.0001 & 0.0005 & none & 512 & 0.9626 & 0.9404 & 0.000429 & 19 & 51201 \\
+P2\_cross\_day & 256-128 & 0.0001 & 0.0005 & none & 512 & 0.9991 & 0.9997 & 0.000259 & 23 & 50689 \\
+P3\_clean\_cross\_day & 256-128 & 0.0001 & 0.0005 & none & 512 & 0.9994 & 0.9997 & 0.000103 & 38 & 50689 \\
+\bottomrule
+\end{tabular}
+\end{table*}

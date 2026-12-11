@@ -1,0 +1,22 @@
+{
+  "dataset": "UNSW-NB15",
+  "model": "MLP",
+  "protocol": "P3_clean_official",
+  "phase": "train",
+  "repetition": 2,
+  "seed": 0,
+  "n_fit": 100630,
+  "n_features": 193,
+  "wall_time_s": 7.816051305970177,
+  "process_cpu_time_s": 7.879999999999999,
+  "rss_start_mb": 213.9765625,
+  "rss_end_mb": 232.1796875,
+  "peak_rss_mb": 261.14453125,
+  "delta_peak_rss_mb": 47.16796875,
+  "model_path": "",
+  "model_size_mb": 0.35613441467285156,
+  "python_version": "3.11.17",
+  "scikit_learn_version": "1.9.1",
+  "xgboost_version": "3.2.0",
+  "controlled_threads": 1
+}

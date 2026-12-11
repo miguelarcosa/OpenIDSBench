@@ -1,0 +1,15 @@
+OpenIDSBench - CICIDS2017 - Step 09 MLP
+==============================================================================
+Configuration reused from UNSW-NB15.
+HPO seed=0
+Final seeds=[0, 42, 1337, 2026, 9999]
+batch_size=512
+max_iter=200
+early_stopping=True, validation_fraction=0.1
+P1: HPO on frozen random validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of Monday-Wednesday; refit on all Monday-Wednesday.
+Thursday: OOD diagnostic only for P2/P3. Friday: final test.
+
+P1_random: arch=128, alpha=0.0001, lr=0.0005, weight=none, selection_MCC(seed0)=0.987741, OOD_MCC(mean)=0.984515, test_MCC(mean)=0.984494, CI95=[0.982922, 0.986067], Recall=0.984784, FPR=0.002367, FNR=0.015216
+P2_cross_day: arch=256-128, alpha=0.001, lr=0.001, weight=none, selection_MCC(seed0)=0.988339, OOD_MCC(mean)=0.068298, test_MCC(mean)=0.344729, CI95=[0.311606, 0.377853], Recall=0.193991, FPR=0.002382, FNR=0.806009
+P3_clean_cross_day: arch=256-128, alpha=0.0001, lr=0.0005, weight=none, selection_MCC(seed0)=0.994935, OOD_MCC(mean)=0.112452, test_MCC(mean)=0.430515, CI95=[0.398097, 0.462932], Recall=0.267132, FPR=0.000472, FNR=0.732868

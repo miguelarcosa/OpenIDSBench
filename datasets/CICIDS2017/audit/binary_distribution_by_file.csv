@@ -1,0 +1,17 @@
+source_file,binary_label,class_name,count,fraction
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,0,Benign,97718,0.4328689450486168
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,1,Attack,128027,0.5671310549513832
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,0,Benign,127537,0.4452066032038594
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,1,Attack,158930,0.5547933967961406
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv,0,Benign,189067,0.9897085843807091
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv,1,Attack,1966,0.010291415619290908
+MachineLearningCSV/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv,0,Benign,529918,1.0
+MachineLearningCSV/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv,1,Attack,0,0.0
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,0,Benign,288566,0.9998752607397038
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,1,Attack,36,0.00012473926029618645
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,0,Benign,168186,0.9872040195813718
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,1,Attack,2180,0.01279598041862813
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,0,Benign,432074,0.9689734901067258
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,1,Attack,13835,0.031026509893274188
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,0,Benign,440031,0.6352376126565065
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,1,Attack,252672,0.36476238734349353

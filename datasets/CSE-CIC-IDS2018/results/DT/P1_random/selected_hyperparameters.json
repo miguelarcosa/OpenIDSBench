@@ -1,0 +1,12 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "model": "DecisionTree",
+  "protocol": "P1_random",
+  "criterion": "gini",
+  "max_depth": 20,
+  "min_samples_leaf": 10,
+  "class_weight": null,
+  "random_state": 0,
+  "threshold": 0.5,
+  "selection_metric": "MCC"
+}

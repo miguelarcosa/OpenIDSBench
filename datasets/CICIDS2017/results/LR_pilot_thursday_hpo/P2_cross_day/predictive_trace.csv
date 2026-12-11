@@ -1,0 +1,2 @@
+dataset,model,protocol,refit_rows,features,final_fit_time_s,test_inference_time_s,test_throughput_rows_s,final_converged,final_n_iter,convergence_warning,wall_time_s,process_cpu_time_s,rss_start_mb,rss_end_mb,peak_rss_mb,delta_peak_rss_mb,model_size_mb,python_version,numpy_version,scikit_learn_version
+CICIDS2017,LR,P2_cross_day,2127498,68,16.597739786840975,0.015547860879451036,45230980.9981288,True,190,,16.613668334903196,393.4499999999989,1289.08984375,1459.421875,1459.421875,170.33203125,0.0007963180541992188,3.11.17,2.4.6,1.9.1

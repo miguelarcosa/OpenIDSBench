@@ -1,0 +1,27 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 07 Random Forest
+==============================================================================
+n_estimators=300
+HPO seed=0
+Final seeds=[0, 42, 1337, 2026, 9999]
+HPO checkpoints: enabled after every configuration
+Final-seed checkpoints: enabled after every seed
+P1: HPO on frozen random validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of training block; refit on all training block.
+OOD: diagnostic only for P2/P3; never used for HPO.
+
+P1_random: depth=20, features=0.5, leaf=5, cw=None, selection_MCC(seed0)=0.964426, test_MCC(mean)=0.964645, CI95=[0.964621, 0.964668], Recall=0.944428, FPR=0.000562, FNR=0.055572
+P2_cross_day: depth=20, features=0.5, leaf=1, cw=None, selection_MCC(seed0)=0.999991, test_MCC(mean)=-0.000187, CI95=[-0.000703, 0.000329], Recall=0.000031, FPR=0.000034, FNR=0.999969
+P3_clean_cross_day: depth=40, features=0.5, leaf=5, cw=balanced_subsample, selection_MCC(seed0)=0.999982, test_MCC(mean)=0.004575, CI95=[0.003415, 0.005734], Recall=0.000362, FPR=0.000185, FNR=0.999638
+
+OOD DIAGNOSTIC (mean over final seeds)
+P2_cross_day: MCC=0.182658, Recall=0.040948, FPR=0.000004, FNR=0.959052
+P3_clean_cross_day: MCC=0.035933, Recall=0.005841, FPR=0.000011, FNR=0.994159
+
+NOTE:
+- pr_auc is computed with sklearn.average_precision_score.
+- Predictive training uses n_jobs=-1.
+- Final controlled operational benchmarking is separate.
+- P2/P3 selection-to-test differences reflect source/day/attack-family shift, not pure IID gaps.
+
+Current invocation wall time seconds: 208749.941
+STEP07_RF_OK=True

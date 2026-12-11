@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Final MLP test performance on CSE-CIC-IDS2018 over five seeds. MCC is reported as mean with 95\% confidence interval. AP denotes average precision.}
+\label{tab:csecic2018_mlp_test}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Protocol & MCC [95\% CI] & F1 & Precision & Recall & ROC-AUC & AP & FPR & FNR \\
+\midrule
+P1\_random & 0.9629 [0.9624, 0.9635] & 0.9686 & 0.9967 & 0.941930 & 0.9877 & 0.9777 & 0.000626 & 0.058070 \\
+P2\_cross\_day & 0.0134 [0.0131, 0.0136] & 0.0044 & 0.3793 & 0.002203 & 0.6094 & 0.2861 & 0.001046 & 0.997797 \\
+P3\_clean\_cross\_day & 0.0136 [0.0068, 0.0203] & 0.0039 & 0.3355 & 0.001966 & 0.5490 & 0.1719 & 0.000789 & 0.998034 \\
+\bottomrule
+\end{tabular}
+\end{table*}

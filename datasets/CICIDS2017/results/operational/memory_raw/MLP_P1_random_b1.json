@@ -1,0 +1,16 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "MLP",
+  "protocol": "P1_random",
+  "batch_size": 1,
+  "threads": 1,
+  "baseline_rss_mb": 167.5546875,
+  "peak_rss_mb": 168.39453125,
+  "delta_peak_rss_mb": 0.83984375,
+  "end_rss_mb": 168.39453125,
+  "model_size_mb": 0.10428524017333984,
+  "latency_median_s": 6.759399548172951e-05,
+  "latency_p95_s": 0.00010042274370789527,
+  "throughput_rows_s": 14794.21349297657,
+  "repeats": 50
+}

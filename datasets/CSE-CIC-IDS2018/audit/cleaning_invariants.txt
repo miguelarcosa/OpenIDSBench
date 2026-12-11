@@ -1,0 +1,8 @@
+CSE-CIC-IDS2018 Step 02 Cleaning Invariants
+======================================================================
+arithmetic_ok=True
+residual_embedded_header_rows=0
+residual_invalid_negative_rows=0
+residual_conflict_rows=0
+residual_within_source_duplicate_rows=0
+ALL_INVARIANTS_OK=True

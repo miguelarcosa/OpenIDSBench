@@ -1,0 +1,4 @@
+protocol_a,protocol_b,n_models,kendall_tau_b,p_value
+P1_random,P2_cross_day,5,0.39999999999999997,0.48333333333333334
+P1_random,P3_clean_cross_day,5,0.0,1.0
+P2_cross_day,P3_clean_cross_day,5,0.6,0.23333333333333334

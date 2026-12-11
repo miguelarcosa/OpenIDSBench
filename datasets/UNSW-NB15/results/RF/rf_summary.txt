@@ -1,0 +1,56 @@
+OpenIDSBench - UNSW-NB15 - Random Forest Summary
+============================================================================
+UTC timestamp: 2026-10-27T17:32:27.345610+00:00
+HPO seed: 0
+Final seeds: [0, 42, 1337, 2026, 9999]
+n_estimators: 300
+
+SELECTION RULE
+Maximum validation MCC; ties resolved by lower FNR, lower total node count, then lower max depth.
+
+FINAL TEST RESULTS (mean over 5 seeds)
+P1_random:
+  max_depth=40
+  max_features=0.5
+  min_samples_leaf=1
+  class_weight=None
+  validation MCC=0.892658
+  test MCC=0.901225 [95% CI 0.900926, 0.901523]
+  test F1=0.964166
+  test precision=0.966839
+  test recall=0.961508
+  test FPR=0.058394
+  test FNR=0.038492
+
+P2_official:
+  max_depth=40
+  max_features=0.5
+  min_samples_leaf=1
+  class_weight=None
+  validation MCC=0.912441
+  test MCC=0.751525 [95% CI 0.749969, 0.753080]
+  test F1=0.892777
+  test precision=0.816742
+  test recall=0.984422
+  test FPR=0.270622
+  test FNR=0.015578
+
+P3_clean_official:
+  max_depth=None
+  max_features=0.5
+  min_samples_leaf=1
+  class_weight=balanced_subsample
+  validation MCC=0.876249
+  test MCC=0.683611 [95% CI 0.683114, 0.684109]
+  test F1=0.799116
+  test precision=0.680488
+  test recall=0.967836
+  test FPR=0.256200
+  test FNR=0.032164
+
+TOTAL EXPERIMENT WALL TIME
+1718.250947 s
+
+NOTE
+The HPO stage uses validation only. Five final seeds are evaluated after hyperparameters are frozen.
+Operational benchmarking is deferred to the isolated-process benchmark stage.

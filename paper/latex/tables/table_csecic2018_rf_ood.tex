@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering
+\caption{Random Forest OOD diagnostic performance on CSE-CIC-IDS2018 over five seeds. The OOD partition is never used for hyperparameter selection.}
+\label{tab:csecic2018_rf_ood}
+\small
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Protocol & MCC [95\% CI] & F1 & Precision & Recall & ROC-AUC & AP & FPR & FNR\\
+\midrule
+P2\_cross\_day & 0.1827 [0.1405, 0.2248] & 0.0779 & 0.8222 & 0.040948 & 0.7882 & 0.2269 & 0.000004 & 0.959052 \\
+P3\_clean\_cross\_day & 0.0359 [0.0343, 0.0376] & 0.0114 & 0.2222 & 0.005841 & 0.7852 & 0.1824 & 0.000011 & 0.994159 \\
+\bottomrule
+\end{tabular}
+\end{table*}

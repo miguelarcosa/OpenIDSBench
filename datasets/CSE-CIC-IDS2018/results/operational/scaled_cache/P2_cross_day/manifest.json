@@ -1,0 +1,9 @@
+{
+  "protocol": "P2_cross_day",
+  "train_size": 3302908912,
+  "train_mtime_ns": 1795034707575954853,
+  "test_size": 542027040,
+  "test_mtime_ns": 1795034718676954175,
+  "fit_split": "train",
+  "dtype": "float32"
+}

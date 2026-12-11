@@ -1,0 +1,19 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 02 Cleaning
+==============================================================================
+
+Input valid rows after structural-header exclusion: 16,232,943
+Invalid-negative rows removed: 15
+Global conflict fingerprints: 22,339
+Rows removed because of conflicting predictor fingerprints: 170,766
+Within-source duplicate predictor+label rows removed: 3,843,526
+Output rows: 12,218,636
+Total reduction from valid input: 24.729385%
+Wall time seconds: 523.548
+
+IMPORTANT:
+- Cross-source/day overlap is intentionally NOT removed in Step 02.
+- Protocol-specific train/OOD/test decontamination is performed in Step 03.
+- NaN/+/-Inf are retained for train-only preprocessing.
+- All predictive features are canonical float64; CSV serialization uses %.17g.
+
+ALL_INVARIANTS_OK=True

@@ -1,0 +1,92 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "step": "06_train_dt",
+  "model": "DecisionTree",
+  "random_state": 0,
+  "criterion_grid": [
+    "gini",
+    "entropy"
+  ],
+  "max_depth_grid": [
+    10,
+    20,
+    null
+  ],
+  "min_samples_leaf_grid": [
+    1,
+    5,
+    10
+  ],
+  "class_weight_grid": [
+    "None",
+    "balanced"
+  ],
+  "selection_metric": "MCC",
+  "decision_threshold": 0.5,
+  "threshold_tuned": false,
+  "pr_auc_note": "Column pr_auc is retained for backward compatibility and equals sklearn.average_precision_score.",
+  "operational_note": "Fit times are trace-only; controlled operational benchmarking is performed separately.",
+  "total_wall_time_s": 26781.10632203007,
+  "models": [
+    {
+      "dataset": "CSE-CIC-IDS2018",
+      "model": "DecisionTree",
+      "protocol": "P1_random",
+      "criterion": "gini",
+      "max_depth": 20,
+      "min_samples_leaf": 10,
+      "class_weight": null,
+      "random_state": 0,
+      "threshold": 0.5,
+      "selection_metric": "MCC",
+      "n_final_fit": 13798001,
+      "n_features": 70,
+      "final_tree_depth": 20,
+      "final_n_leaves": 7641,
+      "final_n_nodes": 15281,
+      "final_fit_time_s_trace": 475.3821969300043,
+      "model_file": "/home/miguel/Documentos/OpenIDSBench/datasets/CSE-CIC-IDS2018/artifacts/models/DT_P1_random.joblib",
+      "model_sha256": "3615f3cb2a4be703577d8a00c3437590caa76387442895226bd312d332aaac62"
+    },
+    {
+      "dataset": "CSE-CIC-IDS2018",
+      "model": "DecisionTree",
+      "protocol": "P2_cross_day",
+      "criterion": "entropy",
+      "max_depth": null,
+      "min_samples_leaf": 1,
+      "class_weight": "balanced",
+      "random_state": 0,
+      "threshold": 0.5,
+      "selection_metric": "MCC",
+      "n_final_fit": 12143047,
+      "n_features": 68,
+      "final_tree_depth": 27,
+      "final_n_leaves": 119,
+      "final_n_nodes": 237,
+      "final_fit_time_s_trace": 79.98874798812903,
+      "model_file": "/home/miguel/Documentos/OpenIDSBench/datasets/CSE-CIC-IDS2018/artifacts/models/DT_P2_cross_day.joblib",
+      "model_sha256": "1dfb2283313aa06c7d794dd95e5bfeeb578359ee891c2d7f809ea2e0c3f578a2"
+    },
+    {
+      "dataset": "CSE-CIC-IDS2018",
+      "model": "DecisionTree",
+      "protocol": "P3_clean_cross_day",
+      "criterion": "entropy",
+      "max_depth": 20,
+      "min_samples_leaf": 5,
+      "class_weight": null,
+      "random_state": 0,
+      "threshold": 0.5,
+      "selection_metric": "MCC",
+      "n_final_fit": 8780099,
+      "n_features": 68,
+      "final_tree_depth": 20,
+      "final_n_leaves": 106,
+      "final_n_nodes": 211,
+      "final_fit_time_s_trace": 53.95992021681741,
+      "model_file": "/home/miguel/Documentos/OpenIDSBench/datasets/CSE-CIC-IDS2018/artifacts/models/DT_P3_clean_cross_day.joblib",
+      "model_sha256": "2bdce7663d718c03cfd24e702b03459a1c6bc94cd928547947cd304ce6a5b120"
+    }
+  ]
+}

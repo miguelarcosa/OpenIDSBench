@@ -1,0 +1,36 @@
+{
+  "dataset": "UNSW-NB15",
+  "models": [
+    "LR",
+    "DT",
+    "RF",
+    "XGB",
+    "MLP"
+  ],
+  "protocols": [
+    "P1_random",
+    "P2_official",
+    "P3_clean_official"
+  ],
+  "repetitions": 3,
+  "operational_seed": 0,
+  "controlled_threads": 1,
+  "single_record_samples_per_process": 1000,
+  "batch_sizes": [
+    32,
+    256,
+    1024,
+    "full"
+  ],
+  "batch_warmups": 5,
+  "batch_measured_repetitions": 30,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1",
+    "VECLIB_MAXIMUM_THREADS": "1",
+    "BLIS_NUM_THREADS": "1"
+  },
+  "training_and_inference_measured_in_separate_clean_processes": true
+}

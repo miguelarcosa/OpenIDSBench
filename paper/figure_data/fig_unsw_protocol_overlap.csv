@@ -1,0 +1,4 @@
+protocol,train_validation,train_test,validation_test
+P1 Random,7389,7501,4863
+P2 Official,5131,1220,578
+P3 Clean official,0,0,0

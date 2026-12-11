@@ -1,0 +1,79 @@
+feature,missing,positive_inf,negative_inf,finite_count,finite_min,finite_max,all_missing,globally_constant
+Dst Port,0,0,0,16232943,0.0,65535.0,False,False
+Protocol,0,0,0,16232943,0.0,17.0,False,False
+Flow Duration,0,0,0,16232943,-919011000000.0,120000000.0,False,False
+Tot Fwd Pkts,0,0,0,16232943,1.0,309629.0,False,False
+Tot Bwd Pkts,0,0,0,16232943,0.0,123118.0,False,False
+TotLen Fwd Pkts,0,0,0,16232943,0.0,144391846.0,False,False
+TotLen Bwd Pkts,0,0,0,16232943,0.0,156360426.0,False,False
+Fwd Pkt Len Max,0,0,0,16232943,0.0,64440.0,False,False
+Fwd Pkt Len Min,0,0,0,16232943,0.0,1460.0,False,False
+Fwd Pkt Len Mean,0,0,0,16232943,0.0,16529.3138401559,False,False
+Fwd Pkt Len Std,0,0,0,16232943,0.0,18401.5827717299,False,False
+Bwd Pkt Len Max,0,0,0,16232943,0.0,65160.0,False,False
+Bwd Pkt Len Min,0,0,0,16232943,0.0,1460.0,False,False
+Bwd Pkt Len Mean,0,0,0,16232943,0.0,33879.28358,False,False
+Bwd Pkt Len Std,0,0,0,16232943,0.0,22448.413526582273,False,False
+Flow Byts/s,59721,36039,0,16137183,0.0,1806642857.14286,False,False
+Flow Pkts/s,0,95760,0,16137183,-0.0088953248,6000000.0,False,False
+Flow IAT Mean,0,0,0,16232943,-828220000000.0,120000000.0,False,False
+Flow IAT Std,0,0,0,16232943,0.0,474354474600.909,False,False
+Flow IAT Max,0,0,0,16232943,-828220000000.0,979781000000.0,False,False
+Flow IAT Min,0,0,0,16232943,-947405000000.0,120000000.0,False,False
+Fwd IAT Tot,0,0,0,16232943,-919011000000.0,120000000.0,False,False
+Fwd IAT Mean,0,0,0,16232943,-828220000000.0,120000000.0,False,False
+Fwd IAT Std,0,0,0,16232943,0.0,474354474600.909,False,False
+Fwd IAT Max,0,0,0,16232943,-828220000000.0,979781000000.0,False,False
+Fwd IAT Min,0,0,0,16232943,-947405000000.0,120000000.0,False,False
+Bwd IAT Tot,0,0,0,16232943,0.0,120000000.0,False,False
+Bwd IAT Mean,0,0,0,16232943,0.0,120000000.0,False,False
+Bwd IAT Std,0,0,0,16232943,0.0,84837189.5109486,False,False
+Bwd IAT Max,0,0,0,16232943,0.0,120000000.0,False,False
+Bwd IAT Min,0,0,0,16232943,0.0,120000000.0,False,False
+Fwd PSH Flags,0,0,0,16232943,0.0,1.0,False,False
+Bwd PSH Flags,0,0,0,16232943,0.0,0.0,False,True
+Fwd URG Flags,0,0,0,16232943,0.0,1.0,False,False
+Bwd URG Flags,0,0,0,16232943,0.0,0.0,False,True
+Fwd Header Len,0,0,0,16232943,0.0,2477032.0,False,False
+Bwd Header Len,0,0,0,16232943,0.0,2462372.0,False,False
+Fwd Pkts/s,0,0,0,16232943,0.0,6000000.0,False,False
+Bwd Pkts/s,0,0,0,16232943,0.0,2000000.0,False,False
+Pkt Len Min,0,0,0,16232943,0.0,1460.0,False,False
+Pkt Len Max,0,0,0,16232943,0.0,65160.0,False,False
+Pkt Len Mean,0,0,0,16232943,0.0,17344.98473,False,False
+Pkt Len Std,0,0,0,16232943,0.0,22788.28621,False,False
+Pkt Len Var,0,0,0,16232943,0.0,519000000.0,False,False
+FIN Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+SYN Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+RST Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+PSH Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+ACK Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+URG Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+CWE Flag Count,0,0,0,16232943,0.0,1.0,False,False
+ECE Flag Cnt,0,0,0,16232943,0.0,1.0,False,False
+Down/Up Ratio,0,0,0,16232943,0.0,311.0,False,False
+Pkt Size Avg,0,0,0,16232943,0.0,17478.40769,False,False
+Fwd Seg Size Avg,0,0,0,16232943,0.0,16529.3138401559,False,False
+Bwd Seg Size Avg,0,0,0,16232943,0.0,33879.28358,False,False
+Fwd Byts/b Avg,0,0,0,16232943,0.0,0.0,False,True
+Fwd Pkts/b Avg,0,0,0,16232943,0.0,0.0,False,True
+Fwd Blk Rate Avg,0,0,0,16232943,0.0,0.0,False,True
+Bwd Byts/b Avg,0,0,0,16232943,0.0,0.0,False,True
+Bwd Pkts/b Avg,0,0,0,16232943,0.0,0.0,False,True
+Bwd Blk Rate Avg,0,0,0,16232943,0.0,0.0,False,True
+Subflow Fwd Pkts,0,0,0,16232943,1.0,309629.0,False,False
+Subflow Fwd Byts,0,0,0,16232943,0.0,144391846.0,False,False
+Subflow Bwd Pkts,0,0,0,16232943,0.0,123118.0,False,False
+Subflow Bwd Byts,0,0,0,16232943,0.0,156360426.0,False,False
+Init Fwd Win Byts,0,0,0,16232943,-1.0,65535.0,False,False
+Init Bwd Win Byts,0,0,0,16232943,-1.0,65535.0,False,False
+Fwd Act Data Pkts,0,0,0,16232943,0.0,309628.0,False,False
+Fwd Seg Size Min,0,0,0,16232943,0.0,56.0,False,False
+Active Mean,0,0,0,16232943,0.0,114000000.0,False,False
+Active Std,0,0,0,16232943,0.0,75232413.85230836,False,False
+Active Max,0,0,0,16232943,0.0,114000000.0,False,False
+Active Min,0,0,0,16232943,0.0,114000000.0,False,False
+Idle Mean,0,0,0,16232943,0.0,395571421052.631,False,False
+Idle Std,0,0,0,16232943,0.0,262247866338.599,False,False
+Idle Max,0,0,0,16232943,0.0,979781000000.0,False,False
+Idle Min,0,0,0,16232943,0.0,239934000000.0,False,False

@@ -1,0 +1,32 @@
+OpenIDSBench - CSE-CIC-IDS2018 - Step 09 MLP
+==============================================================================
+sklearn_version=1.9.1
+HPO seed=0
+Final seeds=[0, 42, 1337, 2026, 9999]
+solver=adam
+activation=relu
+batch_size=512
+max_iter=200
+early_stopping=True
+validation_fraction=0.1
+HPO checkpoints: enabled after every configuration
+Final-seed checkpoints: enabled after every seed
+Scaling: Step-04 scaled matrices reused when available; otherwise reconstructed from TRAIN only and cached.
+OOD: diagnostic only for P2/P3; never used for HPO or scaling.
+
+P1_random: arch=256-128, alpha=0.0001, lr=0.0005, weights=none, selection_MCC(seed0)=0.962596, test_MCC(mean)=0.962926, CI95=[0.962351, 0.963500], Recall=0.941930, FPR=0.000626, FNR=0.058070
+P2_cross_day: arch=256-128, alpha=0.0001, lr=0.0005, weights=none, selection_MCC(seed0)=0.999133, test_MCC(mean)=0.013374, CI95=[0.013146, 0.013603], Recall=0.002203, FPR=0.001046, FNR=0.997797
+P3_clean_cross_day: arch=256-128, alpha=0.0001, lr=0.0005, weights=none, selection_MCC(seed0)=0.999406, test_MCC(mean)=0.013567, CI95=[0.006841, 0.020293], Recall=0.001966, FPR=0.000789, FNR=0.998034
+
+OOD DIAGNOSTIC (mean over final seeds)
+P2_cross_day: MCC=0.049122, Recall=0.027586, FPR=0.000115, FNR=0.972414
+P3_clean_cross_day: MCC=0.055410, Recall=0.032243, FPR=0.000131, FNR=0.967757
+
+NOTE:
+- pr_auc is computed with sklearn.average_precision_score.
+- Threshold is fixed at 0.5 and is not tuned.
+- Predictive trace timings are not the final operational benchmark.
+- P2/P3 selection-to-test differences reflect source/day/attack-family shift, not pure IID generalization gaps.
+
+Current invocation wall time seconds: 79074.299
+STEP09_MLP_OK=True

@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Test MCC comparison of all five OpenIDSBench models on UNSW-NB15.}
+\label{tab:unsw_all_models_mcc}
+\begin{tabular}{lrrrrr}
+\toprule
+\textbf{Protocol} & \textbf{LR} & \textbf{DT} & \textbf{RF} & \textbf{XGBoost} & \textbf{MLP} \\
+\midrule
+P1 Random & 0.8011 & 0.8717 & \textbf{0.9012} & 0.8948 & 0.8661 \\
+P2 Official & 0.6416 & 0.7398 & 0.7515 & \textbf{0.7525} & 0.7266 \\
+P3 Clean official & 0.5611 & \textbf{0.6850} & 0.6836 & 0.6818 & 0.6503 \\
+\bottomrule
+\end{tabular}
+\end{table}

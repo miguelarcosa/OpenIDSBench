@@ -1,0 +1,2 @@
+dataset,model,protocol,selection_source,final_refit_source,final_fit_time_s,ood_inference_time_s,test_inference_time_s,test_throughput_rows_s,tree_depth,tree_leaves,tree_nodes,model_size_mb,python_version,numpy_version,scikit_learn_version
+CICIDS2017,DT,P1_random,frozen_validation,train_plus_frozen_validation,42.31005338183604,0.03644935600459576,0.03441024478524923,12339697.16431718,20,767,1533,0.03202629089355469,3.11.17,2.4.6,1.9.1

@@ -1,0 +1,70 @@
+OpenIDSBench - UNSW-NB15 - Logistic Regression Summary
+============================================================================
+UTC timestamp: 2026-10-26T22:48:42.504761+00:00
+Solver: newton-cg
+Penalty: l2
+Decision threshold: 0.5
+Controlled threads: 1
+
+HYPERPARAMETER GRID
+C: [0.01, 0.1, 1.0, 10.0, 100.0]
+class_weight: [None, 'balanced']
+
+SELECTION RULE
+Maximum validation MCC; ties resolved by lower FNR, lower validation inference time, then lower C.
+
+FINAL TEST RESULTS
+P1_random:
+  selected C=100.0
+  selected class_weight=balanced
+  validation MCC=0.796546
+  test MCC=0.801103
+  test F1=0.926432
+  test precision=0.938299
+  test recall=0.914862
+  test FPR=0.106523
+  test FNR=0.085138
+  training wall time=32.343881 s
+  training delta peak RSS=148.512 MB
+  model size=0.001287 MB
+  inference median=0.000836449 s
+  throughput median=46208415.492 rows/s
+
+P2_official:
+  selected C=10.0
+  selected class_weight=None
+  validation MCC=0.853688
+  test MCC=0.641611
+  test F1=0.850005
+  test precision=0.754802
+  test recall=0.972690
+  test FPR=0.387135
+  test FNR=0.027310
+  training wall time=14.454278 s
+  training delta peak RSS=117.727 MB
+  model size=0.001281 MB
+  inference median=0.002256121 s
+  throughput median=36493105.444 rows/s
+
+P3_clean_official:
+  selected C=100.0
+  selected class_weight=balanced
+  validation MCC=0.816431
+  test MCC=0.561114
+  test F1=0.726088
+  test precision=0.583908
+  test recall=0.959796
+  test FPR=0.385598
+  test FNR=0.040204
+  training wall time=10.783195 s
+  training delta peak RSS=0.004 MB
+  model size=0.001275 MB
+  inference median=0.001216688 s
+  throughput median=43264995.338 rows/s
+
+TOTAL EXPERIMENT WALL TIME
+301.144784 s
+
+NOTE
+TEST labels were not used for hyperparameter selection.
+Repeated TEST inference is used only for timing the already-frozen final model.

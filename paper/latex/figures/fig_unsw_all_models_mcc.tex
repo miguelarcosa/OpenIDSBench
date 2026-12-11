@@ -1,0 +1,18 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,width=0.96\linewidth,height=8cm,ylabel={Test MCC},
+symbolic x coords={P1 Random,P2 Official,P3 Clean official},xtick=data,
+ymin=0,ymax=1,bar width=6pt,
+legend style={at={(0.5,-0.20)},anchor=north,legend columns=5},grid=major]
+\addplot table[col sep=comma,x=protocol,y=LR]{../figure_data/fig_unsw_all_models_mcc.csv};
+\addplot table[col sep=comma,x=protocol,y=DT]{../figure_data/fig_unsw_all_models_mcc.csv};
+\addplot table[col sep=comma,x=protocol,y=RF]{../figure_data/fig_unsw_all_models_mcc.csv};
+\addplot table[col sep=comma,x=protocol,y=XGB]{../figure_data/fig_unsw_all_models_mcc.csv};
+\addplot table[col sep=comma,x=protocol,y=MLP]{../figure_data/fig_unsw_all_models_mcc.csv};
+\legend{LR,DT,RF,XGBoost,MLP}
+\end{axis}
+\end{tikzpicture}
+\caption{Test MCC comparison of all five models across UNSW-NB15 evaluation protocols.}
+\label{fig:unsw_all_models_mcc}
+\end{figure}

@@ -1,0 +1,2 @@
+dataset,model,protocol,selection_source,final_refit_source,final_fit_time_s,thursday_inference_time_s,test_inference_time_s,test_throughput_rows_s,final_converged,final_n_iter,convergence_warning,model_size_mb,python_version,numpy_version,scikit_learn_version
+CICIDS2017,LR,P1_random,frozen_validation,train_plus_frozen_validation,44.41633783187717,0.010943000903353095,0.008695925120264292,48828847.319593176,True,409,,0.0008029937744140625,3.11.17,2.4.6,1.9.1

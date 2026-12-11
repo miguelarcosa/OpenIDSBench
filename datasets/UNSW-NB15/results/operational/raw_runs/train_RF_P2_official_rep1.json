@@ -1,0 +1,22 @@
+{
+  "dataset": "UNSW-NB15",
+  "model": "RF",
+  "protocol": "P2_official",
+  "phase": "train",
+  "repetition": 1,
+  "seed": 0,
+  "n_fit": 175341,
+  "n_features": 194,
+  "wall_time_s": 468.1883918119129,
+  "process_cpu_time_s": 471.9,
+  "rss_start_mb": 218.07421875,
+  "rss_end_mb": 449.15625,
+  "peak_rss_mb": 485.359375,
+  "delta_peak_rss_mb": 267.28515625,
+  "model_path": "/home/miguel/Documentos/OpenIDSBench/datasets/UNSW-NB15/results/operational/models/RF_P2_official_seed0.joblib",
+  "model_size_mb": 40.19283390045166,
+  "python_version": "3.11.17",
+  "scikit_learn_version": "1.9.1",
+  "xgboost_version": "3.2.0",
+  "controlled_threads": 1
+}

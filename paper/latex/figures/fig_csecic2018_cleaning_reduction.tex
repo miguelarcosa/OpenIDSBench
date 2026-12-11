@@ -1,0 +1,30 @@
+\begin{figure*}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    width=0.97\textwidth,
+    height=7.5cm,
+    ylabel={Rows removed},
+    xlabel={Source date},
+    symbolic x coords={
+        2018-02-14,2018-02-15,2018-02-16,2018-02-20,2018-02-21,
+        2018-02-22,2018-02-23,2018-02-28,2018-03-01,2018-03-02
+    },
+    xtick=data,
+    x tick label style={rotate=45,anchor=east},
+    ymajorgrids=true,
+    legend style={at={(0.5,1.15)},anchor=south,legend columns=3},
+]
+\addplot table[x=source_date,y=invalid_negative_removed,col sep=comma]
+{paper/figure_data/fig_csecic2018_cleaning_reduction.csv};
+\addplot table[x=source_date,y=conflict_rows_removed,col sep=comma]
+{paper/figure_data/fig_csecic2018_cleaning_reduction.csv};
+\addplot table[x=source_date,y=within_source_duplicates_removed,col sep=comma]
+{paper/figure_data/fig_csecic2018_cleaning_reduction.csv};
+\legend{Invalid negative,Conflict,Duplicate}
+\end{axis}
+\end{tikzpicture}
+\caption{Rows removed during deterministic cleaning of CSE-CIC-IDS2018.}
+\label{fig:csecic2018-cleaning-reduction}
+\end{figure*}

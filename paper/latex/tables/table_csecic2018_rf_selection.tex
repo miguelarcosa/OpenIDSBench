@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\caption{Random Forest hyperparameters selected by validation MCC on CSE-CIC-IDS2018. For P2 and P3, the OOD split is diagnostic only and is not used for model selection.}
+\label{tab:csecic2018_rf_selection}
+\small
+\begin{tabular}{lrrrrlrrrr}
+\toprule
+Protocol & Trees & Depth & Features & Leaf & Class weight & MCC & Recall & FPR & Nodes\\
+\midrule
+P1\_random & 300 & 20 & 0.5 & 5 & None & 0.9644 & 0.9443 & 0.000606 & 4757996 \\
+P2\_cross\_day & 300 & 20 & 0.5 & 1 & None & 1.0000 & 1.0000 & 0.000003 & 129978 \\
+P3\_clean\_cross\_day & 300 & 40 & 0.5 & 5 & balanced\_subsample & 1.0000 & 1.0000 & 0.000004 & 174136 \\
+\bottomrule
+\end{tabular}
+\end{table*}

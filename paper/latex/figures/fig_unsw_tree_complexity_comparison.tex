@@ -1,0 +1,15 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[ybar,width=0.94\linewidth,height=7.5cm,ymode=log,ylabel={Total tree nodes (log scale)},
+symbolic x coords={P1 Random,P2 Official,P3 Clean official},xtick=data,
+bar width=8pt,legend style={at={(0.5,-0.18)},anchor=north,legend columns=3},grid=major]
+\addplot table[col sep=comma,x=protocol,y=dt_nodes]{../figure_data/fig_unsw_tree_complexity_comparison.csv};
+\addplot table[col sep=comma,x=protocol,y=rf_nodes]{../figure_data/fig_unsw_tree_complexity_comparison.csv};
+\addplot table[col sep=comma,x=protocol,y=xgb_nodes]{../figure_data/fig_unsw_tree_complexity_comparison.csv};
+\legend{DT,RF,XGBoost}
+\end{axis}
+\end{tikzpicture}
+\caption{Structural complexity of tree-based models on UNSW-NB15.}
+\label{fig:unsw_tree_complexity_comparison}
+\end{figure}

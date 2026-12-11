@@ -1,0 +1,27 @@
+\begin{figure*}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    ybar,
+    ymode=log,
+    bar width=7pt,
+    width=0.95\textwidth,
+    height=8cm,
+    ylabel={Training time (s, log scale)},
+    symbolic x coords={P1_random,P2_cross_day,P3_clean_cross_day},
+    xtick=data,
+    xticklabels={P1 random,P2 cross-day,P3 clean cross-day},
+    grid=major,
+    legend style={at={(0.5,1.03)},anchor=south,legend columns=5},
+]
+\addplot table[x=protocol,y=LR,col sep=comma]{paper/figure_data/fig_cicids_operational_training.csv};
+\addplot table[x=protocol,y=DT,col sep=comma]{paper/figure_data/fig_cicids_operational_training.csv};
+\addplot table[x=protocol,y=RF,col sep=comma]{paper/figure_data/fig_cicids_operational_training.csv};
+\addplot table[x=protocol,y=XGB,col sep=comma]{paper/figure_data/fig_cicids_operational_training.csv};
+\addplot table[x=protocol,y=MLP,col sep=comma]{paper/figure_data/fig_cicids_operational_training.csv};
+\legend{LR,DT,RF,XGB,MLP}
+\end{axis}
+\end{tikzpicture}
+\caption{CICIDS2017 training time under controlled single-thread execution.}
+\label{fig:cicids-operational-training}
+\end{figure*}

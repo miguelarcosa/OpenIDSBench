@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Decision Tree hyperparameters selected by validation MCC on CSE-CIC-IDS2018. For P2 and P3, selection uses only the internal stratified validation subset of the training block; the OOD split is not used for model selection.}
+\label{tab:csecic2018_dt_selection}
+\small
+\begin{tabular}{llrrlrrrr}
+\toprule
+Protocol & Criterion & Depth & Leaf & Class weight & MCC & Recall & FPR & Nodes \\
+\midrule
+P1\_random & gini & 20 & 10 & None & 0.9640 & 0.9441 & 0.0007 & 13873 \\
+P2\_cross\_day & entropy & None & 1 & balanced & 1.0000 & 1.0000 & 0.0000 & 233 \\
+P3\_clean\_cross\_day & entropy & 20 & 5 & None & 1.0000 & 1.0000 & 0.0000 & 205 \\
+\bottomrule
+\end{tabular}
+\end{table}

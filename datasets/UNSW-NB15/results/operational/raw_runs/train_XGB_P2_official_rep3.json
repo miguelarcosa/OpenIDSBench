@@ -1,0 +1,22 @@
+{
+  "dataset": "UNSW-NB15",
+  "model": "XGB",
+  "protocol": "P2_official",
+  "phase": "train",
+  "repetition": 3,
+  "seed": 0,
+  "n_fit": 175341,
+  "n_features": 194,
+  "wall_time_s": 5.971246282104403,
+  "process_cpu_time_s": 6.039999999999999,
+  "rss_start_mb": 218.3671875,
+  "rss_end_mb": 371.58203125,
+  "peak_rss_mb": 433.35546875,
+  "delta_peak_rss_mb": 214.98828125,
+  "model_path": "",
+  "model_size_mb": 1.135671615600586,
+  "python_version": "3.11.17",
+  "scikit_learn_version": "1.9.1",
+  "xgboost_version": "3.2.0",
+  "controlled_threads": 1
+}

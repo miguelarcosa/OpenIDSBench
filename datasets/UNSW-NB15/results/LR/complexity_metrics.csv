@@ -1,0 +1,4 @@
+dataset,model,protocol,n_input_features,n_coefficients,n_nonzero_coefficients,intercept_parameters,total_parameters,coefficient_l1_norm,coefficient_l2_norm,n_iter,converged
+UNSW-NB15,LogisticRegression,P1_random,196,196,196,1,197,448.843017578125,86.24171447753906,20,True
+UNSW-NB15,LogisticRegression,P2_official,194,194,194,1,195,247.8643341064453,43.645267486572266,18,True
+UNSW-NB15,LogisticRegression,P3_clean_official,193,193,193,1,194,380.2164611816406,74.21842956542969,16,True

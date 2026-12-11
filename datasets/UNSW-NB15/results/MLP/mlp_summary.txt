@@ -1,0 +1,57 @@
+OpenIDSBench - UNSW-NB15 - MLP Summary
+========================================================================
+UTC timestamp: 2026-10-27T23:56:06.563999+00:00
+HPO seed: 0
+Final seeds: [0, 42, 1337, 2026, 9999]
+Early stopping: True
+Internal validation fraction: 0.1
+
+SELECTION RULE
+Maximum external-validation MCC; ties resolved by lower FNR, fewer parameters, then higher alpha.
+
+FINAL TEST RESULTS (mean over 5 seeds)
+P1_random:
+  architecture=256-128
+  alpha=0.001
+  learning_rate_init=0.001
+  sample_weight_mode=none
+  validation MCC=0.866765
+  test MCC=0.866119 [95% CI 0.863984, 0.868254]
+  test F1=0.951360
+  test precision=0.954607
+  test recall=0.948164
+  test FPR=0.079885
+  test FNR=0.051836
+
+P2_official:
+  architecture=256-128
+  alpha=0.0001
+  learning_rate_init=0.001
+  sample_weight_mode=none
+  validation MCC=0.886082
+  test MCC=0.726601 [95% CI 0.713603, 0.739599]
+  test F1=0.883137
+  test precision=0.808759
+  test recall=0.972721
+  test FPR=0.282081
+  test FNR=0.027279
+
+P3_clean_official:
+  architecture=128-64
+  alpha=0.0001
+  learning_rate_init=0.001
+  sample_weight_mode=none
+  validation MCC=0.845822
+  test MCC=0.650313 [95% CI 0.642548, 0.658079]
+  test F1=0.781222
+  test precision=0.667953
+  test recall=0.940816
+  test FPR=0.263745
+  test FNR=0.059184
+
+TOTAL EXPERIMENT WALL TIME
+2852.898524 s
+
+NOTE
+External TEST is not used for HPO or early stopping.
+Operational benchmarking is deferred to the isolated-process benchmark stage.

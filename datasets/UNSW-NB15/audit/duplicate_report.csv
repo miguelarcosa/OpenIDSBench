@@ -1,0 +1,7 @@
+scope,definition,duplicate_rows_keep_false,duplicate_rows_removable_keep_first
+train,full_row,0,0
+train,predictors_plus_label,83792,74072
+train,predictors_only,84049,74301
+test,full_row,0,0
+test,predictors_plus_label,34693,28380
+test,predictors_only,34704,28386

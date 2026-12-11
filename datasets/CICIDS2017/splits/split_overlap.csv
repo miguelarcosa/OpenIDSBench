@@ -1,0 +1,10 @@
+protocol,left_split,right_split,shared_fingerprints,right_rows_affected_fingerprint,exact_overlap_verified,exact_shared_predictor_vectors,right_rows_removed_for_overlap
+P1_random,train,validation,32791,54957,False,,0
+P1_random,train,test,32414,54782,False,,0
+P1_random,validation,test,13813,32619,False,,0
+P2_cross_day,train,validation,14531,30191,False,,0
+P2_cross_day,train,test,15250,29102,False,,0
+P2_cross_day,validation,test,10975,24346,False,,0
+P3_clean_cross_day,train,validation,0,0,True,0.0,0
+P3_clean_cross_day,train,test,0,0,True,0.0,0
+P3_clean_cross_day,validation,test,0,0,True,0.0,0

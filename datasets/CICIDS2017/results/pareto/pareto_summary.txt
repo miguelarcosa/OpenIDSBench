@@ -1,0 +1,34 @@
+OpenIDSBench - CICIDS2017 - Pareto analysis
+========================================================================
+
+Primary 4D objectives:
+  maximize MCC
+  minimize FNR
+  maximize full-batch throughput
+  minimize inference peak RSS at batch=1024
+
+4D PARETO FRONTS
+P1_random: XGB, DT, MLP, LR
+  dominated: RF <- XGB
+P2_cross_day: LR, MLP
+  dominated: DT <- LR
+  dominated: RF <- LR
+  dominated: XGB <- LR;DT
+P3_clean_cross_day: LR, MLP
+  dominated: DT <- LR
+  dominated: RF <- LR;DT
+  dominated: XGB <- LR;DT
+
+2D PROJECTIONS
+mcc_throughput
+  P1_random: LR, DT, XGB
+  P2_cross_day: LR
+  P3_clean_cross_day: LR
+mcc_memory
+  P1_random: DT, XGB, MLP
+  P2_cross_day: LR, MLP
+  P3_clean_cross_day: LR, MLP
+fnr_throughput
+  P1_random: LR, DT, XGB
+  P2_cross_day: LR
+  P3_clean_cross_day: LR

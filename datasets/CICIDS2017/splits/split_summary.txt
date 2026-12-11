@@ -1,0 +1,38 @@
+OpenIDSBench - CICIDS2017 - Step 03 Protocol Splits
+============================================================================
+
+PROTOCOL DEFINITIONS
+P1_random: raw pooled corpus, stratified 70/15/15, seed=0.
+P2_cross_day: raw Monday-Wednesday train, Thursday validation, Friday test.
+P3_clean_cross_day: cleaned cross-day split with within-split deduplication and exact predictor-overlap removal.
+
+SPLIT MANIFEST
+P1_random | train: rows=1981520, benign=1591168, attack=390352, attack_fraction=0.196996
+P1_random | validation: rows=424611, benign=340964, attack=83647, attack_fraction=0.196997
+P1_random | test: rows=424612, benign=340965, attack=83647, attack_fraction=0.196996
+P2_cross_day | train: rows=1668530, benign=1402023, attack=266507, attack_fraction=0.159726
+P2_cross_day | validation: rows=458968, benign=456752, attack=2216, attack_fraction=0.004828
+P2_cross_day | test: rows=703245, benign=414322, attack=288923, attack_fraction=0.410843
+P3_clean_cross_day | train: rows=1527133, benign=1324353, attack=202780, attack_fraction=0.132785
+P3_clean_cross_day | validation: rows=398110, benign=395931, attack=2179, attack_fraction=0.005473
+P3_clean_cross_day | test: rows=595723, benign=375502, attack=220221, attack_fraction=0.369670
+
+P3 CONTROLS
+within_split_dedup | train: before=1535408, removed=8275, after=1527133
+within_split_dedup | validation: before=416657, removed=4065, after=412592
+within_split_dedup | test: before=620783, removed=5477, after=615306
+cross_split_overlap_removal | validation: before=412592, removed=14482, after=398110
+cross_split_overlap_removal_vs_train | test: before=615306, removed=15230, after=600076
+cross_split_overlap_removal_vs_validation | test: before=600076, removed=4353, after=595723
+
+P3 FINAL EXACT-OVERLAP INVARIANTS
+train vs validation: exact_shared_predictor_vectors=0, right_rows_affected=0
+train vs test: exact_shared_predictor_vectors=0, right_rows_affected=0
+validation vs test: exact_shared_predictor_vectors=0, right_rows_affected=0
+
+METHODOLOGICAL NOTE
+P2/P3 represent cross-day evaluation with substantial attack-prevalence and attack-family shift; they should not be described as a simple IID chronological holdout.
+
+OPERATIONAL
+Wall time: 444.829 s
+Peak RSS: 6358.617 MB

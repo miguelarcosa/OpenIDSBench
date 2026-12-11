@@ -1,0 +1,11 @@
+source,source_date,unique_predictor_fingerprints,predictor_only_duplicate_rows,predictor_label_duplicate_rows,conflict_fingerprints,conflict_rows
+Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-14,674808,373767,373767,0,0
+Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-15,884658,163917,163917,0,0
+Friday-16-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-16,591901,456673,456673,0,0
+Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-20,6120535,1828213,1828213,0,0
+Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-21,561405,487170,487170,0,0
+Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-22,906923,141652,141652,0,0
+Friday-23-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-23,910658,137917,137915,2,6
+Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv,2018-02-28,508780,104291,94901,9390,51995
+Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv,2018-03-01,282656,48444,40217,8227,44625
+Friday-02-03-2018_TrafficForML_CICFlowMeter.csv,2018-03-02,823732,224843,224843,0,0

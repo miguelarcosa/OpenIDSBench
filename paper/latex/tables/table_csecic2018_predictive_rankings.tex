@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Model ranking by final-test MCC on CSE-CIC-IDS2018. Rankings are relative within each protocol and must not be interpreted as evidence of acceptable absolute performance when MCC is near zero.}
+\label{tab:csecic2018_predictive_rankings}
+\small
+\begin{tabular}{lrrlrr}
+\toprule
+Protocol & Rank & Model & MCC & Recall & FNR \\
+\midrule
+P1\_random & 1 & XGB & 0.964676 & 0.943395 & 0.056605 \\
+P1\_random & 2 & RF & 0.964645 & 0.944428 & 0.055572 \\
+P1\_random & 3 & DT & 0.964221 & 0.944272 & 0.055728 \\
+P1\_random & 4 & MLP & 0.962926 & 0.941930 & 0.058070 \\
+P1\_random & 5 & LR & 0.781163 & 0.771725 & 0.228275 \\
+P2\_cross\_day & 1 & MLP & 0.013374 & 0.002203 & 0.997797 \\
+P2\_cross\_day & 2 & XGB & -0.000081 & 0.000045 & 0.999955 \\
+P2\_cross\_day & 3 & RF & -0.000187 & 0.000031 & 0.999969 \\
+P2\_cross\_day & 4 & DT & -0.002502 & 0.000000 & 1.000000 \\
+P2\_cross\_day & 5 & LR & -0.019646 & 0.002725 & 0.997275 \\
+P3\_clean\_cross\_day & 1 & MLP & 0.013567 & 0.001966 & 0.998034 \\
+P3\_clean\_cross\_day & 2 & DT & 0.008449 & 0.000731 & 0.999269 \\
+P3\_clean\_cross\_day & 3 & XGB & 0.007777 & 0.000435 & 0.999565 \\
+P3\_clean\_cross\_day & 4 & RF & 0.004575 & 0.000362 & 0.999638 \\
+P3\_clean\_cross\_day & 5 & LR & -0.011799 & 0.003953 & 0.996047 \\
+\bottomrule
+\end{tabular}
+\end{table}

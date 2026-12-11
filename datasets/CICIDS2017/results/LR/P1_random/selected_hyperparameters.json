@@ -1,0 +1,11 @@
+{
+  "dataset": "CICIDS2017",
+  "model": "LR",
+  "protocol": "P1_random",
+  "C": 100.0,
+  "class_weight": null,
+  "selection_metric": "MCC",
+  "selection_source": "frozen_validation",
+  "selection_seed": 0,
+  "threshold": 0.5
+}

@@ -1,0 +1,6 @@
+OpenIDSBench GitHub publication release
+========================================================================
+Files represented: 934
+Total bytes: 5085669
+Symlinks: 0
+Large raw/intermediate datasets and trained-model binaries excluded.

@@ -1,0 +1,17 @@
+source_file,feature,dtype,missing_count,positive_inf_count,negative_inf_count
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Flow Bytes/s,float64,4,30,0
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv,Flow Packets/s,float64,0,34,0
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Flow Bytes/s,float64,15,356,0
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv,Flow Packets/s,float64,0,371,0
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv,Flow Bytes/s,float64,28,94,0
+MachineLearningCSV/MachineLearningCVE/Friday-WorkingHours-Morning.pcap_ISCX.csv,Flow Packets/s,float64,0,122,0
+MachineLearningCSV/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv,Flow Bytes/s,float64,64,373,0
+MachineLearningCSV/MachineLearningCVE/Monday-WorkingHours.pcap_ISCX.csv,Flow Packets/s,float64,0,437,0
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow Bytes/s,float64,18,189,0
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv,Flow Packets/s,float64,0,207,0
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow Bytes/s,float64,20,115,0
+MachineLearningCSV/MachineLearningCVE/Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv,Flow Packets/s,float64,0,135,0
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,Flow Bytes/s,float64,201,63,0
+MachineLearningCSV/MachineLearningCVE/Tuesday-WorkingHours.pcap_ISCX.csv,Flow Packets/s,float64,0,264,0
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,Flow Bytes/s,float64,1008,289,0
+MachineLearningCSV/MachineLearningCVE/Wednesday-workingHours.pcap_ISCX.csv,Flow Packets/s,float64,0,1297,0

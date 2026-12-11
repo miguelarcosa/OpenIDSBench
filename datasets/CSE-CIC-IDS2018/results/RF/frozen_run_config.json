@@ -1,0 +1,35 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "step": "07_train_rf",
+  "model": "RandomForest",
+  "n_estimators": 300,
+  "hpo_seed": 0,
+  "final_seeds": [
+    0,
+    42,
+    1337,
+    2026,
+    9999
+  ],
+  "max_depth_grid": [
+    "20",
+    "40",
+    "None"
+  ],
+  "max_features_grid": [
+    "sqrt",
+    "0.5"
+  ],
+  "min_samples_leaf_grid": [
+    1,
+    5
+  ],
+  "class_weight_grid": [
+    "None",
+    "balanced_subsample"
+  ],
+  "threshold": 0.5,
+  "selection_metric": "MCC",
+  "n_jobs_predictive": -1,
+  "bootstrap": true
+}

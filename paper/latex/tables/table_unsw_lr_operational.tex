@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Operational characteristics of the final Logistic Regression models on UNSW-NB15.}
+\label{tab:unsw_lr_operational}
+\begin{tabular}{lrrrr}
+\toprule
+\textbf{Protocol} & \textbf{Training (s)} & \textbf{$\Delta$ peak RSS (MB)} & \textbf{Model size (MB)} & \textbf{Batch throughput (rows/s)} \\
+\midrule
+P1 Random & 32.344 & 148.51 & 0.00129 & 46,208,415 \\
+P2 Official & 14.454 & 117.73 & 0.00128 & 36,493,105 \\
+P3 Clean official & 10.783 & 0.00 & 0.00128 & 43,264,995 \\
+\bottomrule
+\end{tabular}
+\end{table}

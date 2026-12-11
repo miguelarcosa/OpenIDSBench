@@ -1,0 +1,2 @@
+dataset,stage,train_rows,test_rows,total_rows,source_size_mb,csv_load_time_s,wall_time_s,process_cpu_time_s,rss_start_mb,rss_end_mb,peak_rss_mb,avg_cpu_cores_used,throughput_rows_s
+UNSW-NB15,01_audit,175341,82332,257673,45.46529579162598,0.09094875200025854,2.0908476799995697,2.27,72.20703125,468.58984375,513.09765625,1.0856840609261729,123238.53261278843

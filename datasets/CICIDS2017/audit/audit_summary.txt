@@ -1,0 +1,34 @@
+OpenIDSBench - CICIDS2017 - Step 01 Audit
+========================================================================
+Source files: 8
+Total rows: 2830743
+Columns: 79
+Label column: Label
+Predictor candidates before exclusion review: 78
+
+BINARY DISTRIBUTION
+Benign: 2273097 (80.300366%)
+Attack: 557646 (19.699634%)
+
+CORPUS DUPLICATES
+full_row: duplicate_rows=403550, removable_keep_first=308381, unique=2522362
+predictors_binary_label: duplicate_rows=403550, removable_keep_first=308381, unique=2522362
+predictors_only: duplicate_rows=404558, removable_keep_first=309079, unique=2521664
+
+BINARY CONFLICTS
+Conflicting predictor fingerprints: 698
+Rows affected: 7020
+
+DATA QUALITY
+Features with NaN/+inf/-inf events: 2
+Global constant predictor candidates: 8
+Candidate identifier/non-model columns: 0
+
+OPERATIONAL
+Wall time: 8.971 s
+Peak RSS: 1393.484 MB
+Throughput: 315555.90 rows/s
+
+NOTE
+Raw files were not modified.
+Protocol construction is deferred until the per-file class distributions are reviewed.

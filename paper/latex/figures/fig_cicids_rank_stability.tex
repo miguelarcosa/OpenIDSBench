@@ -1,0 +1,28 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=\linewidth,
+    height=7cm,
+    ylabel={Rank (1 = best)},
+    symbolic x coords={P1_random,P2_cross_day,P3_clean_cross_day},
+    xtick=data,
+    xticklabels={P1 random,P2 cross-day,P3 clean cross-day},
+    y dir=reverse,
+    ymin=1,
+    ymax=5,
+    ytick={1,2,3,4,5},
+    grid=major,
+    legend style={at={(0.5,1.03)},anchor=south,legend columns=5},
+]
+\addplot+[mark=*] table[x=protocol,y=LR,col sep=comma]{paper/figure_data/fig_cicids_rank_stability.csv};
+\addplot+[mark=*] table[x=protocol,y=DT,col sep=comma]{paper/figure_data/fig_cicids_rank_stability.csv};
+\addplot+[mark=*] table[x=protocol,y=RF,col sep=comma]{paper/figure_data/fig_cicids_rank_stability.csv};
+\addplot+[mark=*] table[x=protocol,y=XGB,col sep=comma]{paper/figure_data/fig_cicids_rank_stability.csv};
+\addplot+[mark=*] table[x=protocol,y=MLP,col sep=comma]{paper/figure_data/fig_cicids_rank_stability.csv};
+\legend{LR,DT,RF,XGB,MLP}
+\end{axis}
+\end{tikzpicture}
+\caption{CICIDS2017 model-rank instability across evaluation protocols.}
+\label{fig:cicids-rank-stability}
+\end{figure}

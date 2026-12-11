@@ -1,0 +1,22 @@
+{
+  "dataset": "UNSW-NB15",
+  "model": "LR",
+  "protocol": "P1_random",
+  "phase": "train",
+  "repetition": 1,
+  "seed": 0,
+  "n_fit": 219022,
+  "n_features": 196,
+  "wall_time_s": 32.087688711006194,
+  "process_cpu_time_s": 32.35,
+  "rss_start_mb": 252.23828125,
+  "rss_end_mb": 262.0859375,
+  "peak_rss_mb": 402.40234375,
+  "delta_peak_rss_mb": 150.1640625,
+  "model_path": "/home/miguel/Documentos/OpenIDSBench/datasets/UNSW-NB15/results/operational/models/LR_P1_random_seed0.joblib",
+  "model_size_mb": 0.0012922286987304688,
+  "python_version": "3.11.17",
+  "scikit_learn_version": "1.9.1",
+  "xgboost_version": "3.2.0",
+  "controlled_threads": 1
+}

@@ -1,0 +1,11 @@
+CSE-CIC-IDS2018 Step 03 Protocol Invariants
+========================================================================
+raw_structurally_valid_rows=16232943
+p1_total_rows=16232943
+p1_total_ok=True
+p2_total_rows=16232943
+p2_total_ok=True
+p3_arithmetic_ok=True
+p3_unique_predictor_owner_invariant=True
+p3_cross_block_predictor_overlap=0 (owner-first construction)
+ALL_INVARIANTS_OK=True

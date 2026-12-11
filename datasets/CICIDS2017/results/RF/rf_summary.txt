@@ -1,0 +1,12 @@
+OpenIDSBench - CICIDS2017 - Step 07 Random Forest
+==============================================================================
+n_estimators=300
+HPO seed=0
+Final seeds=[0, 42, 1337, 2026, 9999]
+P1: HPO on frozen random validation; refit train+validation.
+P2/P3: HPO on internal stratified 15% of Monday-Wednesday; refit on all Monday-Wednesday.
+Thursday: OOD diagnostic only for P2/P3. Friday: final test.
+
+P1_random: depth=40, features=0.5, leaf=5, cw=None, selection_MCC(seed0)=0.997702, OOD_MCC(mean)=0.998288, test_MCC(mean)=0.997572, CI95=[0.997558, 0.997586], Recall=0.998738, FPR=0.000648, FNR=0.001262
+P2_cross_day: depth=20, features=0.5, leaf=1, cw=balanced_subsample, selection_MCC(seed0)=0.999360, OOD_MCC(mean)=0.901186, test_MCC(mean)=0.434527, CI95=[0.434510, 0.434543], Recall=0.283714, FPR=0.000182, FNR=0.716286
+P3_clean_cross_day: depth=40, features=0.5, leaf=1, cw=balanced_subsample, selection_MCC(seed0)=0.999450, OOD_MCC(mean)=0.907024, test_MCC(mean)=0.264833, CI95=[0.264237, 0.265430], Recall=0.107289, FPR=0.000119, FNR=0.892711
